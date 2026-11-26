@@ -3518,6 +3518,56 @@ const PRODUCTS = [
     "specs": {},
     "pickup": true,
     "stock": null
+  },
+  {
+    "id": 165,
+    "slug": "sala-butaca",
+    "name": "Sala Butaca",
+    "category": "muebles",
+    "subcategory": "sala",
+    "subcategoryLabel": "Juegos de Sala",
+    "price": null,
+    "compareAtPrice": null,
+    "brand": "AudioPionner",
+    "specs": {
+      "Material": "Tapizado premium",
+      "Medidas": "Consultar en tienda",
+      "Garantía": "12 meses"
+    },
+    "pickup": true,
+    "stock": null,
+    "image": "sala-butaca.jpg",
+    "gallery": [
+      "sala-butaca.jpg",
+      "sala-butaca-1.jpg",
+      "sala-butaca-2.jpg"
+    ],
+    "description": "Sofá de dos puestos con dos butacas de respaldo curvo acanalado en abanico y patas doradas. Tapizado gris suave que combina con cualquier espacio y le da a tu sala un toque elegante."
+  },
+  {
+    "id": 166,
+    "slug": "sala-bray",
+    "name": "Sala Bray",
+    "category": "muebles",
+    "subcategory": "sala",
+    "subcategoryLabel": "Juegos de Sala",
+    "price": null,
+    "compareAtPrice": null,
+    "brand": "AudioPionner",
+    "specs": {
+      "Material": "Tapizado premium",
+      "Medidas": "Consultar en tienda",
+      "Garantía": "12 meses"
+    },
+    "pickup": true,
+    "stock": null,
+    "image": "sala-bray.jpg",
+    "gallery": [
+      "sala-bray.jpg",
+      "sala-bray-1.jpg",
+      "sala-bray-2.jpg"
+    ],
+    "description": "Sala esquinera en tono crema con brazos acanalados y bases doradas. Amplia y cómoda, pensada para reunir a toda la familia sin quedarse sin puesto."
   }
 ];
 
