@@ -3568,6 +3568,51 @@ const PRODUCTS = [
       "sala-bray-2.jpg"
     ],
     "description": "Sala esquinera en tono crema con brazos acanalados y bases doradas. Amplia y cómoda, pensada para reunir a toda la familia sin quedarse sin puesto."
+  },
+  {
+    "id": 167,
+    "slug": "lavadora-lg-13kg-automatica-negra",
+    "name": "Lavadora LG 13 kg automática negra",
+    "category": "electrodomesticos",
+    "subcategory": "lavadoras",
+    "subcategoryLabel": "Lavadoras",
+    "image": "lavadora-lg-13kg-automatica-negra.jpg",
+    "price": null,
+    "compareAtPrice": null,
+    "brand": "LG",
+    "description": "Lavadora automática de carga superior, 13 kg, color negro. Pregunta por WhatsApp disponibilidad y opciones de financiación.",
+    "specs": {
+      "Marca": "LG",
+      "Capacidad": "13 kg",
+      "Tipo": "Automática, carga superior",
+      "Color": "Negro"
+    },
+    "pickup": true,
+    "stock": null,
+    "nueva": true
+  },
+  {
+    "id": 168,
+    "slug": "lavadora-lg-wp15bar",
+    "name": "Lavadora LG 15 kg semiautomática WP15BAR",
+    "category": "electrodomesticos",
+    "subcategory": "lavadoras",
+    "subcategoryLabel": "Lavadoras",
+    "image": "lavadora-lg-wp15bar.jpg",
+    "price": null,
+    "compareAtPrice": null,
+    "brand": "LG",
+    "description": "Lavadora semiautomática de doble tina, 15 kg, color gris. Pregunta por WhatsApp disponibilidad y opciones de financiación.",
+    "specs": {
+      "Marca": "LG",
+      "Referencia": "WP15BAR",
+      "Capacidad": "15 kg",
+      "Tipo": "Semiautomática, doble tina",
+      "Color": "Gris"
+    },
+    "pickup": true,
+    "stock": null,
+    "nueva": true
   }
 ];
 

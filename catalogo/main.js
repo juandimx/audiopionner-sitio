@@ -221,6 +221,7 @@ function renderHeader() {
     ["muebles.html?sub=colchones", "Colchones"],
     ["neveras.html", "Neveras"],
     ["aires.html", "Aires"],
+    ["lavadoras.html", "Lavadoras"],
     ["tiendas.html", "Tiendas"],
   ];
   const navLinks = links.map(([href, label]) => `<a href="${base}${href}">${label}</a>`).join("");
@@ -295,6 +296,7 @@ function renderFooter() {
           <a href="${base}muebles.html?sub=consolas">Consolas</a>
           <a href="${base}neveras.html">Neveras</a>
           <a href="${base}aires.html">Aires acondicionados</a>
+          <a href="${base}lavadoras.html">Lavadoras</a>
         </div>
         <div>
           <h5>Financiación</h5>
