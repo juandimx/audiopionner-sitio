@@ -3613,6 +3613,160 @@ const PRODUCTS = [
     "pickup": true,
     "stock": null,
     "nueva": true
+  },
+  {
+    "id": 169,
+    "slug": "lavadora-lg-8kg-semiautomatica-blanca",
+    "name": "Lavadora LG 8 kg semiautomática blanca",
+    "category": "electrodomesticos",
+    "subcategory": "lavadoras",
+    "subcategoryLabel": "Lavadoras",
+    "image": "lavadora-lg-8kg-semiautomatica-blanca.jpg",
+    "price": null,
+    "compareAtPrice": null,
+    "brand": "LG",
+    "description": "Lavadora semiautomática de doble tina, 8 kg, color blanco. Pregunta por WhatsApp disponibilidad y opciones de financiación.",
+    "specs": {
+      "Marca": "LG",
+      "Capacidad": "8 kg",
+      "Tipo": "Semiautomática, doble tina",
+      "Color": "Blanco"
+    },
+    "pickup": true,
+    "stock": null,
+    "nueva": true
+  },
+  {
+    "id": 170,
+    "slug": "lavadora-mabe-9kg-automatica-gris",
+    "name": "Lavadora Mabe 9 kg automática gris",
+    "category": "electrodomesticos",
+    "subcategory": "lavadoras",
+    "subcategoryLabel": "Lavadoras",
+    "image": "lavadora-mabe-9kg-automatica-gris.jpg",
+    "price": null,
+    "compareAtPrice": null,
+    "brand": "Mabe",
+    "description": "Lavadora automática digital de carga superior, 9 kg, color gris. Pregunta por WhatsApp disponibilidad y opciones de financiación.",
+    "specs": {
+      "Marca": "Mabe",
+      "Capacidad": "9 kg",
+      "Tipo": "Automática, carga superior",
+      "Color": "Gris"
+    },
+    "pickup": true,
+    "stock": null,
+    "nueva": true
+  },
+  {
+    "id": 171,
+    "slug": "lavadora-mabe-14kg-automatica-gris",
+    "name": "Lavadora Mabe 14 kg automática gris",
+    "category": "electrodomesticos",
+    "subcategory": "lavadoras",
+    "subcategoryLabel": "Lavadoras",
+    "image": "lavadora-mabe-14kg-automatica-gris.jpg",
+    "price": null,
+    "compareAtPrice": null,
+    "brand": "Mabe",
+    "description": "Lavadora automática digital de carga superior, 14 kg, color gris. Pregunta por WhatsApp disponibilidad y opciones de financiación.",
+    "specs": {
+      "Marca": "Mabe",
+      "Capacidad": "14 kg",
+      "Tipo": "Automática, carga superior",
+      "Color": "Gris"
+    },
+    "pickup": true,
+    "stock": null,
+    "nueva": true
+  },
+  {
+    "id": 172,
+    "slug": "lavadora-mabe-16kg-automatica-gris",
+    "name": "Lavadora Mabe 16 kg automática gris",
+    "category": "electrodomesticos",
+    "subcategory": "lavadoras",
+    "subcategoryLabel": "Lavadoras",
+    "image": "lavadora-mabe-16kg-automatica-gris.jpg",
+    "price": null,
+    "compareAtPrice": null,
+    "brand": "Mabe",
+    "description": "Lavadora automática digital de carga superior, 16 kg, color gris. Pregunta por WhatsApp disponibilidad y opciones de financiación.",
+    "specs": {
+      "Marca": "Mabe",
+      "Capacidad": "16 kg",
+      "Tipo": "Automática, carga superior",
+      "Color": "Gris"
+    },
+    "pickup": true,
+    "stock": null,
+    "nueva": true
+  },
+  {
+    "id": 173,
+    "slug": "lavadora-mabe-25kg-automatica-wifi",
+    "name": "Lavadora Mabe 25 kg automática gris con WiFi",
+    "category": "electrodomesticos",
+    "subcategory": "lavadoras",
+    "subcategoryLabel": "Lavadoras",
+    "image": "lavadora-mabe-25kg-automatica-wifi.jpg",
+    "price": null,
+    "compareAtPrice": null,
+    "brand": "Mabe",
+    "description": "Lavadora automática de carga superior con WiFi, 25 kg, color gris. Pregunta por WhatsApp disponibilidad y opciones de financiación.",
+    "specs": {
+      "Marca": "Mabe",
+      "Capacidad": "25 kg",
+      "Tipo": "Automática, carga superior, WiFi",
+      "Color": "Gris"
+    },
+    "pickup": true,
+    "stock": null,
+    "nueva": true
+  },
+  {
+    "id": 174,
+    "slug": "lavadora-mabe-13kg-semiautomatica-blanca",
+    "name": "Lavadora Mabe 13 kg semiautomática blanca",
+    "category": "electrodomesticos",
+    "subcategory": "lavadoras",
+    "subcategoryLabel": "Lavadoras",
+    "image": "lavadora-mabe-13kg-semiautomatica-blanca.jpg",
+    "price": null,
+    "compareAtPrice": null,
+    "brand": "Mabe",
+    "description": "Lavadora semiautomática de doble tina, 13 kg, color blanco. Pregunta por WhatsApp disponibilidad y opciones de financiación.",
+    "specs": {
+      "Marca": "Mabe",
+      "Capacidad": "13 kg",
+      "Tipo": "Semiautomática, doble tina",
+      "Color": "Blanco"
+    },
+    "pickup": true,
+    "stock": null,
+    "nueva": true
+  },
+  {
+    "id": 175,
+    "slug": "lavadora-secadora-challenger-14kg-inverter",
+    "name": "Lavadora secadora Challenger 14 kg inverter gris",
+    "category": "electrodomesticos",
+    "subcategory": "lavadoras",
+    "subcategoryLabel": "Lavadoras",
+    "image": "lavadora-secadora-challenger-14kg-inverter.jpg",
+    "price": null,
+    "compareAtPrice": null,
+    "brand": "Challenger",
+    "description": "Lavadora secadora de carga frontal con motor inverter, 14 kg, color gris. Pregunta por WhatsApp disponibilidad y opciones de financiación.",
+    "specs": {
+      "Marca": "Challenger",
+      "Capacidad": "14 kg",
+      "Tipo": "Lavadora secadora, carga frontal, inverter",
+      "Color": "Gris"
+    },
+    "pickup": true,
+    "stock": null,
+    "nueva": true
   }
 ];
 
