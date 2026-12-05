@@ -3903,6 +3903,28 @@ const PRODUCTS = [
     "pickup": true,
     "stock": null,
     "nueva": true
+  },
+  {
+    "id": 182,
+    "slug": "lavadora-westinghouse-7kg-semiautomatica-blanca",
+    "name": "Lavadora Westinghouse 7 kg semiautomática blanca",
+    "category": "electrodomesticos",
+    "subcategory": "lavadoras",
+    "subcategoryLabel": "Lavadoras",
+    "image": "lavadora-westinghouse-7kg-semiautomatica-blanca.jpg",
+    "price": null,
+    "compareAtPrice": null,
+    "brand": "Westinghouse",
+    "description": "Lavadora semiautomática de doble tina, 7 kg, color blanco. Pregunta por WhatsApp disponibilidad y opciones de financiación.",
+    "specs": {
+      "Marca": "Westinghouse",
+      "Capacidad": "7 kg",
+      "Tipo": "Semiautomática, doble tina",
+      "Color": "Blanco"
+    },
+    "pickup": true,
+    "stock": null,
+    "nueva": true
   }
 ];
 
