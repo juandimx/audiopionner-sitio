@@ -3925,6 +3925,117 @@ const PRODUCTS = [
     "pickup": true,
     "stock": null,
     "nueva": true
+  },
+  {
+    "id": 183,
+    "slug": "lavadora-sankey-wm-8015pgr",
+    "name": "Lavadora Sankey 8 kg semiautomática negra WM-8015PGR",
+    "category": "electrodomesticos",
+    "subcategory": "lavadoras",
+    "subcategoryLabel": "Lavadoras",
+    "image": "lavadora-sankey-wm-8015pgr.jpg",
+    "price": null,
+    "compareAtPrice": null,
+    "brand": "Sankey",
+    "description": "Lavadora semiautomática de doble tina, 8 kg, color negro. Pregunta por WhatsApp disponibilidad y opciones de financiación.",
+    "specs": {
+      "Marca": "Sankey",
+      "Referencia": "WM-8015PGR",
+      "Capacidad": "8 kg",
+      "Tipo": "Semiautomática, doble tina",
+      "Color": "Negro"
+    },
+    "pickup": true,
+    "stock": null,
+    "nueva": true
+  },
+  {
+    "id": 184,
+    "slug": "lavadora-secadora-midea-15kg-gris",
+    "name": "Lavadora secadora Midea 15 kg gris",
+    "category": "electrodomesticos",
+    "subcategory": "lavadoras",
+    "subcategoryLabel": "Lavadoras",
+    "image": "lavadora-secadora-midea-15kg-gris.jpg",
+    "price": null,
+    "compareAtPrice": null,
+    "brand": "Midea",
+    "description": "Lavadora secadora de carga frontal, 15 kg, color gris. Pregunta por WhatsApp disponibilidad y opciones de financiación.",
+    "specs": {
+      "Marca": "Midea",
+      "Capacidad": "15 kg",
+      "Tipo": "Lavadora secadora, carga frontal",
+      "Color": "Gris"
+    },
+    "pickup": true,
+    "stock": null,
+    "nueva": true
+  },
+  {
+    "id": 185,
+    "slug": "lavadora-visivo-11kg-automatica-plateada",
+    "name": "Lavadora Visivo 11 kg automática plateada",
+    "category": "electrodomesticos",
+    "subcategory": "lavadoras",
+    "subcategoryLabel": "Lavadoras",
+    "image": "lavadora-visivo-11kg-automatica-plateada.jpg",
+    "price": null,
+    "compareAtPrice": null,
+    "brand": "Visivo",
+    "description": "Lavadora automática digital de carga superior, 11 kg, color plateado. Pregunta por WhatsApp disponibilidad y opciones de financiación.",
+    "specs": {
+      "Marca": "Visivo",
+      "Capacidad": "11 kg",
+      "Tipo": "Automática digital, carga superior",
+      "Color": "Plateado"
+    },
+    "pickup": true,
+    "stock": null,
+    "nueva": true
+  },
+  {
+    "id": 186,
+    "slug": "lavadora-kalley-5kg-semiautomatica-blanca",
+    "name": "Lavadora Kalley 5 kg semiautomática blanca",
+    "category": "electrodomesticos",
+    "subcategory": "lavadoras",
+    "subcategoryLabel": "Lavadoras",
+    "image": "lavadora-kalley-5kg-semiautomatica-blanca.jpg",
+    "price": null,
+    "compareAtPrice": null,
+    "brand": "Kalley",
+    "description": "Lavadora semiautomática de doble tina, 5 kg, color blanco. Pregunta por WhatsApp disponibilidad y opciones de financiación.",
+    "specs": {
+      "Marca": "Kalley",
+      "Capacidad": "5 kg",
+      "Tipo": "Semiautomática, doble tina",
+      "Color": "Blanco"
+    },
+    "pickup": true,
+    "stock": null,
+    "nueva": true
+  },
+  {
+    "id": 187,
+    "slug": "lavadora-kalley-7kg-semiautomatica-blanca",
+    "name": "Lavadora Kalley 7 kg semiautomática blanca",
+    "category": "electrodomesticos",
+    "subcategory": "lavadoras",
+    "subcategoryLabel": "Lavadoras",
+    "image": "lavadora-kalley-7kg-semiautomatica-blanca.jpg",
+    "price": null,
+    "compareAtPrice": null,
+    "brand": "Kalley",
+    "description": "Lavadora semiautomática de doble tina, 7 kg, color blanco. Pregunta por WhatsApp disponibilidad y opciones de financiación.",
+    "specs": {
+      "Marca": "Kalley",
+      "Capacidad": "7 kg",
+      "Tipo": "Semiautomática, doble tina",
+      "Color": "Blanco"
+    },
+    "pickup": true,
+    "stock": null,
+    "nueva": true
   }
 ];
 
