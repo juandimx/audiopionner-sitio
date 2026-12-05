@@ -3767,6 +3767,142 @@ const PRODUCTS = [
     "pickup": true,
     "stock": null,
     "nueva": true
+  },
+  {
+    "id": 176,
+    "slug": "lavadora-midea-10kg-semiautomatica-blanca",
+    "name": "Lavadora Midea 10 kg semiautomática blanca",
+    "category": "electrodomesticos",
+    "subcategory": "lavadoras",
+    "subcategoryLabel": "Lavadoras",
+    "image": "lavadora-midea-10kg-semiautomatica-blanca.jpg",
+    "price": null,
+    "compareAtPrice": null,
+    "brand": "Midea",
+    "description": "Lavadora semiautomática de doble tina, 10 kg, color blanco. Pregunta por WhatsApp disponibilidad y opciones de financiación.",
+    "specs": {
+      "Marca": "Midea",
+      "Capacidad": "10 kg",
+      "Tipo": "Semiautomática, doble tina",
+      "Color": "Blanco"
+    },
+    "pickup": true,
+    "stock": null,
+    "nueva": true
+  },
+  {
+    "id": 177,
+    "slug": "lavadora-secadora-midea-12kg-titanium",
+    "name": "Lavadora secadora Midea 12 kg titanium",
+    "category": "electrodomesticos",
+    "subcategory": "lavadoras",
+    "subcategoryLabel": "Lavadoras",
+    "image": "lavadora-secadora-midea-12kg-titanium.jpg",
+    "price": null,
+    "compareAtPrice": null,
+    "brand": "Midea",
+    "description": "Lavadora secadora de carga frontal, 12 kg, color titanium. Pregunta por WhatsApp disponibilidad y opciones de financiación.",
+    "specs": {
+      "Marca": "Midea",
+      "Capacidad": "12 kg",
+      "Tipo": "Lavadora secadora, carga frontal",
+      "Color": "Titanium"
+    },
+    "pickup": true,
+    "stock": null,
+    "nueva": true
+  },
+  {
+    "id": 178,
+    "slug": "lavadora-sankey-wm-8077p",
+    "name": "Lavadora Sankey 8 kg semiautomática blanca WM-8077P",
+    "category": "electrodomesticos",
+    "subcategory": "lavadoras",
+    "subcategoryLabel": "Lavadoras",
+    "image": "lavadora-sankey-wm-8077p.jpg",
+    "price": null,
+    "compareAtPrice": null,
+    "brand": "Sankey",
+    "description": "Lavadora semiautomática de doble tina, 8 kg, color blanco. Pregunta por WhatsApp disponibilidad y opciones de financiación.",
+    "specs": {
+      "Marca": "Sankey",
+      "Referencia": "WM-8077P",
+      "Capacidad": "8 kg",
+      "Tipo": "Semiautomática, doble tina",
+      "Color": "Blanco"
+    },
+    "pickup": true,
+    "stock": null,
+    "nueva": true
+  },
+  {
+    "id": 179,
+    "slug": "lavadora-sankey-wm-1376ps",
+    "name": "Lavadora Sankey 13 kg semiautomática blanca WM-1376PS",
+    "category": "electrodomesticos",
+    "subcategory": "lavadoras",
+    "subcategoryLabel": "Lavadoras",
+    "image": "lavadora-sankey-wm-1376ps.jpg",
+    "price": null,
+    "compareAtPrice": null,
+    "brand": "Sankey",
+    "description": "Lavadora semiautomática de doble tina, 13 kg, color blanco. Pregunta por WhatsApp disponibilidad y opciones de financiación.",
+    "specs": {
+      "Marca": "Sankey",
+      "Referencia": "WM-1376PS",
+      "Capacidad": "13 kg",
+      "Tipo": "Semiautomática, doble tina",
+      "Color": "Blanco"
+    },
+    "pickup": true,
+    "stock": null,
+    "nueva": true
+  },
+  {
+    "id": 180,
+    "slug": "lavadora-sankey-wm-1415pgr",
+    "name": "Lavadora Sankey 14 kg semiautomática negra WM-1415PGR",
+    "category": "electrodomesticos",
+    "subcategory": "lavadoras",
+    "subcategoryLabel": "Lavadoras",
+    "image": "lavadora-sankey-wm-1415pgr.jpg",
+    "price": null,
+    "compareAtPrice": null,
+    "brand": "Sankey",
+    "description": "Lavadora semiautomática de doble tina, 14 kg, color negro. Pregunta por WhatsApp disponibilidad y opciones de financiación.",
+    "specs": {
+      "Marca": "Sankey",
+      "Referencia": "WM-1415PGR",
+      "Capacidad": "14 kg",
+      "Tipo": "Semiautomática, doble tina",
+      "Color": "Negro"
+    },
+    "pickup": true,
+    "stock": null,
+    "nueva": true
+  },
+  {
+    "id": 181,
+    "slug": "lavadora-sankey-wm-1877p",
+    "name": "Lavadora Sankey 18 kg semiautomática blanca WM-1877P",
+    "category": "electrodomesticos",
+    "subcategory": "lavadoras",
+    "subcategoryLabel": "Lavadoras",
+    "image": "lavadora-sankey-wm-1877p.jpg",
+    "price": null,
+    "compareAtPrice": null,
+    "brand": "Sankey",
+    "description": "Lavadora semiautomática de doble tina, 18 kg, color blanco. Pregunta por WhatsApp disponibilidad y opciones de financiación.",
+    "specs": {
+      "Marca": "Sankey",
+      "Referencia": "WM-1877P",
+      "Capacidad": "18 kg",
+      "Tipo": "Semiautomática, doble tina",
+      "Color": "Blanco"
+    },
+    "pickup": true,
+    "stock": null,
+    "nueva": true
   }
 ];
 
