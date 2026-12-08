@@ -4357,6 +4357,68 @@ const PRODUCTS = [
     "pickup": true,
     "stock": null,
     "nueva": true
+  },
+  {
+    "id": 202,
+    "slug": "patineta-electrica-xiaomi",
+    "name": "Patineta eléctrica Xiaomi",
+    "category": "jugueteria",
+    "subcategory": "jugueteria",
+    "subcategoryLabel": "Juguetería",
+    "image": "patineta-electrica-xiaomi.jpg",
+    "price": null,
+    "compareAtPrice": null,
+    "brand": "Xiaomi",
+    "description": "Patineta eléctrica Xiaomi plegable, con pantalla en el manubrio y freno de mano. Regalo ideal para esta Navidad. Pregunta por WhatsApp la edad recomendada, disponibilidad y opciones de financiación.",
+    "specs": {
+      "Marca": "Xiaomi",
+      "Tipo": "Patineta eléctrica",
+      "Color": "Negro"
+    },
+    "pickup": true,
+    "stock": null,
+    "nueva": true
+  },
+  {
+    "id": 203,
+    "slug": "patineta-electrica-suspension",
+    "name": "Patineta eléctrica con suspensión",
+    "category": "jugueteria",
+    "subcategory": "jugueteria",
+    "subcategoryLabel": "Juguetería",
+    "image": "patineta-electrica-suspension.jpg",
+    "price": null,
+    "compareAtPrice": null,
+    "brand": null,
+    "description": "Patineta eléctrica con suspensión delantera, pantalla en el manubrio, freno de mano y pata de apoyo. Regalo ideal para esta Navidad. Pregunta por WhatsApp la edad recomendada, disponibilidad y opciones de financiación.",
+    "specs": {
+      "Tipo": "Patineta eléctrica",
+      "Suspensión": "Delantera",
+      "Color": "Negro"
+    },
+    "pickup": true,
+    "stock": null,
+    "nueva": true
+  },
+  {
+    "id": 204,
+    "slug": "cuatrimoto-infantil-ranger-winche",
+    "name": "Cuatrimoto infantil Ranger con winche",
+    "category": "jugueteria",
+    "subcategory": "jugueteria",
+    "subcategoryLabel": "Juguetería",
+    "image": "cuatrimoto-infantil-ranger-winche.jpg",
+    "price": null,
+    "compareAtPrice": null,
+    "brand": null,
+    "description": "Cuatrimoto infantil Ranger amarilla y negra, con defensa delantera, winche con gancho y llantas todoterreno. Regalo ideal para esta Navidad. Pregunta por WhatsApp la edad recomendada, disponibilidad y opciones de financiación.",
+    "specs": {
+      "Tipo": "Cuatrimoto infantil",
+      "Color": "Amarillo claro y negro"
+    },
+    "pickup": true,
+    "stock": null,
+    "nueva": true
   }
 ];
 
