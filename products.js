@@ -4419,6 +4419,67 @@ const PRODUCTS = [
     "pickup": true,
     "stock": null,
     "nueva": true
+  },
+  {
+    "id": 205,
+    "slug": "minimoto-cross-azul",
+    "name": "Minimoto tipo cross azul",
+    "category": "jugueteria",
+    "subcategory": "jugueteria",
+    "subcategoryLabel": "Juguetería",
+    "image": "minimoto-cross-azul.jpg",
+    "price": null,
+    "compareAtPrice": null,
+    "brand": null,
+    "description": "Minimoto tipo cross azul y blanca, con suspensión delantera dorada, llantas de taco y pata de apoyo. Regalo ideal para esta Navidad. Pregunta por WhatsApp la edad recomendada, disponibilidad y opciones de financiación.",
+    "specs": {
+      "Tipo": "Minimoto tipo cross",
+      "Color": "Azul y blanco"
+    },
+    "pickup": true,
+    "stock": null,
+    "nueva": true
+  },
+  {
+    "id": 206,
+    "slug": "moto-electrica-infantil-suspension",
+    "name": "Moto eléctrica infantil con suspensión",
+    "category": "jugueteria",
+    "subcategory": "jugueteria",
+    "subcategoryLabel": "Juguetería",
+    "image": "moto-electrica-infantil-suspension.jpg",
+    "price": null,
+    "compareAtPrice": null,
+    "brand": null,
+    "description": "Moto eléctrica infantil tipo cross, verde lima y negra, con suspensión delantera, pantalla en el manubrio y llantas de taco. Regalo ideal para esta Navidad. Pregunta por WhatsApp la edad recomendada, disponibilidad y opciones de financiación.",
+    "specs": {
+      "Tipo": "Moto eléctrica infantil",
+      "Suspensión": "Delantera",
+      "Color": "Verde lima y negro"
+    },
+    "pickup": true,
+    "stock": null,
+    "nueva": true
+  },
+  {
+    "id": 207,
+    "slug": "cuatrimoto-infantil-camuflada-espaldar",
+    "name": "Cuatrimoto infantil camuflada con espaldar",
+    "category": "jugueteria",
+    "subcategory": "jugueteria",
+    "subcategoryLabel": "Juguetería",
+    "image": "cuatrimoto-infantil-camuflada-espaldar.jpg",
+    "price": null,
+    "compareAtPrice": null,
+    "brand": null,
+    "description": "Cuatrimoto infantil camuflada, con asiento con espaldar, parrilla delantera, luces y llantas todoterreno. Regalo ideal para esta Navidad. Pregunta por WhatsApp la edad recomendada, disponibilidad y opciones de financiación.",
+    "specs": {
+      "Tipo": "Cuatrimoto infantil",
+      "Color": "Camuflado"
+    },
+    "pickup": true,
+    "stock": null,
+    "nueva": true
   }
 ];
 
