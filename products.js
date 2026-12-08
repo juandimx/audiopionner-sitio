@@ -4036,6 +4036,265 @@ const PRODUCTS = [
     "pickup": true,
     "stock": null,
     "nueva": true
+  },
+  {
+    "id": 188,
+    "slug": "carro-infantil-zp-3118",
+    "name": "Carro infantil ZP-3118",
+    "category": "jugueteria",
+    "subcategory": "jugueteria",
+    "subcategoryLabel": "Juguetería",
+    "image": "carro-infantil-zp-3118.jpg",
+    "price": null,
+    "compareAtPrice": null,
+    "brand": null,
+    "description": "Carro infantil tipo jeep, color rojo, con luces delanteras y llantas grandes. Regalo ideal para esta Navidad. Pregunta por WhatsApp la edad recomendada, disponibilidad y opciones de financiación.",
+    "specs": {
+      "Tipo": "Carro infantil tipo jeep",
+      "Referencia": "ZP-3118",
+      "Color": "Rojo"
+    },
+    "pickup": true,
+    "stock": null,
+    "nueva": true
+  },
+  {
+    "id": 189,
+    "slug": "buggy-infantil-rojo-negro",
+    "name": "Buggy infantil rojo y negro",
+    "category": "jugueteria",
+    "subcategory": "jugueteria",
+    "subcategoryLabel": "Juguetería",
+    "image": "buggy-infantil-rojo-negro.jpg",
+    "price": null,
+    "compareAtPrice": null,
+    "brand": null,
+    "description": "Buggy infantil de dos puestos, rojo y negro, con barra antivuelco y luces delanteras. Regalo ideal para esta Navidad. Pregunta por WhatsApp la edad recomendada, disponibilidad y opciones de financiación.",
+    "specs": {
+      "Tipo": "Buggy infantil",
+      "Puestos": "2",
+      "Color": "Rojo y negro"
+    },
+    "pickup": true,
+    "stock": null,
+    "nueva": true
+  },
+  {
+    "id": 190,
+    "slug": "cuatrimoto-infantil-ranger",
+    "name": "Cuatrimoto infantil Ranger",
+    "category": "jugueteria",
+    "subcategory": "jugueteria",
+    "subcategoryLabel": "Juguetería",
+    "image": "cuatrimoto-infantil-ranger.jpg",
+    "price": null,
+    "compareAtPrice": null,
+    "brand": null,
+    "description": "Cuatrimoto infantil Ranger negra y amarilla, con parrilla delantera y luces. Regalo ideal para esta Navidad. Pregunta por WhatsApp la edad recomendada, disponibilidad y opciones de financiación.",
+    "specs": {
+      "Tipo": "Cuatrimoto infantil",
+      "Color": "Negro y amarillo"
+    },
+    "pickup": true,
+    "stock": null,
+    "nueva": true
+  },
+  {
+    "id": 191,
+    "slug": "cuatrimoto-infantil-camuflada",
+    "name": "Cuatrimoto infantil camuflada",
+    "category": "jugueteria",
+    "subcategory": "jugueteria",
+    "subcategoryLabel": "Juguetería",
+    "image": "cuatrimoto-infantil-camuflada.jpg",
+    "price": null,
+    "compareAtPrice": null,
+    "brand": null,
+    "description": "Cuatrimoto infantil con diseño camuflado, parrilla y luces delanteras. Regalo ideal para esta Navidad. Pregunta por WhatsApp la edad recomendada, disponibilidad y opciones de financiación.",
+    "specs": {
+      "Tipo": "Cuatrimoto infantil",
+      "Color": "Camuflado"
+    },
+    "pickup": true,
+    "stock": null,
+    "nueva": true
+  },
+  {
+    "id": 192,
+    "slug": "cuatrimoto-infantil-roja-negra",
+    "name": "Cuatrimoto infantil roja y negra",
+    "category": "jugueteria",
+    "subcategory": "jugueteria",
+    "subcategoryLabel": "Juguetería",
+    "image": "cuatrimoto-infantil-roja-negra.jpg",
+    "price": null,
+    "compareAtPrice": null,
+    "brand": null,
+    "description": "Cuatrimoto infantil roja y negra, con parrilla, defensa delantera y llantas todoterreno. Regalo ideal para esta Navidad. Pregunta por WhatsApp la edad recomendada, disponibilidad y opciones de financiación.",
+    "specs": {
+      "Tipo": "Cuatrimoto infantil",
+      "Color": "Rojo y negro"
+    },
+    "pickup": true,
+    "stock": null,
+    "nueva": true
+  },
+  {
+    "id": 193,
+    "slug": "cuatrimoto-infantil-roja",
+    "name": "Cuatrimoto infantil roja deportiva",
+    "category": "jugueteria",
+    "subcategory": "jugueteria",
+    "subcategoryLabel": "Juguetería",
+    "image": "cuatrimoto-infantil-roja.jpg",
+    "price": null,
+    "compareAtPrice": null,
+    "brand": null,
+    "description": "Cuatrimoto infantil deportiva roja, con amortiguadores a la vista y llantas todoterreno. Regalo ideal para esta Navidad. Pregunta por WhatsApp la edad recomendada, disponibilidad y opciones de financiación.",
+    "specs": {
+      "Tipo": "Cuatrimoto infantil",
+      "Color": "Rojo"
+    },
+    "pickup": true,
+    "stock": null,
+    "nueva": true
+  },
+  {
+    "id": 194,
+    "slug": "cuatrimoto-infantil-parasol",
+    "name": "Cuatrimoto infantil con parasol",
+    "category": "jugueteria",
+    "subcategory": "jugueteria",
+    "subcategoryLabel": "Juguetería",
+    "image": "cuatrimoto-parasol-rosada.jpg",
+    "price": null,
+    "compareAtPrice": null,
+    "brand": null,
+    "description": "Cuatrimoto infantil con parasol y luces delanteras, para los más pequeños. Regalo ideal para esta Navidad. Pregunta por WhatsApp la edad recomendada, disponibilidad y opciones de financiación.",
+    "specs": {
+      "Tipo": "Cuatrimoto infantil con parasol",
+      "Colores": "Rosado y azul"
+    },
+    "pickup": true,
+    "stock": null,
+    "colors": [
+      {
+        "name": "Rosado",
+        "hex": "#E2337A",
+        "image": "cuatrimoto-parasol-rosada.jpg"
+      },
+      {
+        "name": "Azul",
+        "hex": "#1F3FB0",
+        "image": "cuatrimoto-parasol-azul.jpg"
+      }
+    ],
+    "nueva": true
+  },
+  {
+    "id": 195,
+    "slug": "moto-infantil-roja-negra",
+    "name": "Moto infantil roja y negra",
+    "category": "jugueteria",
+    "subcategory": "jugueteria",
+    "subcategoryLabel": "Juguetería",
+    "image": "moto-infantil-roja-negra.jpg",
+    "price": null,
+    "compareAtPrice": null,
+    "brand": null,
+    "description": "Moto infantil tipo aventura, roja y negra, con espejos y luces. Regalo ideal para esta Navidad. Pregunta por WhatsApp la edad recomendada, disponibilidad y opciones de financiación.",
+    "specs": {
+      "Tipo": "Moto infantil",
+      "Color": "Rojo y negro"
+    },
+    "pickup": true,
+    "stock": null,
+    "nueva": true
+  },
+  {
+    "id": 196,
+    "slug": "moto-infantil-cross-verde",
+    "name": "Moto infantil tipo cross",
+    "category": "jugueteria",
+    "subcategory": "jugueteria",
+    "subcategoryLabel": "Juguetería",
+    "image": "moto-infantil-cross-verde.jpg",
+    "price": null,
+    "compareAtPrice": null,
+    "brand": null,
+    "description": "Moto infantil tipo cross, verde y negra, con suspensión trasera y llantas de taco. Regalo ideal para esta Navidad. Pregunta por WhatsApp la edad recomendada, disponibilidad y opciones de financiación.",
+    "specs": {
+      "Tipo": "Moto infantil tipo cross",
+      "Color": "Verde y negro"
+    },
+    "pickup": true,
+    "stock": null,
+    "nueva": true
+  },
+  {
+    "id": 197,
+    "slug": "moto-scooter-infantil",
+    "name": "Moto infantil tipo scooter",
+    "category": "jugueteria",
+    "subcategory": "jugueteria",
+    "subcategoryLabel": "Juguetería",
+    "image": "moto-scooter-infantil-fucsia.jpg",
+    "price": null,
+    "compareAtPrice": null,
+    "brand": null,
+    "description": "Moto infantil tipo scooter con luces delanteras y direccionales. Regalo ideal para esta Navidad. Pregunta por WhatsApp la edad recomendada, disponibilidad y opciones de financiación.",
+    "specs": {
+      "Tipo": "Moto infantil tipo scooter",
+      "Colores": "Fucsia y rosado"
+    },
+    "pickup": true,
+    "stock": null,
+    "colors": [
+      {
+        "name": "Fucsia",
+        "hex": "#D1147E",
+        "image": "moto-scooter-infantil-fucsia.jpg"
+      },
+      {
+        "name": "Rosado",
+        "hex": "#F29BB8",
+        "image": "moto-scooter-infantil-rosada.jpg"
+      }
+    ],
+    "nueva": true
+  },
+  {
+    "id": 198,
+    "slug": "patineta-infantil",
+    "name": "Patineta infantil de 3 ruedas",
+    "category": "jugueteria",
+    "subcategory": "jugueteria",
+    "subcategoryLabel": "Juguetería",
+    "image": "patineta-infantil-gris-roja.jpg",
+    "price": null,
+    "compareAtPrice": null,
+    "brand": null,
+    "description": "Patineta infantil de 3 ruedas con freno de mano. Regalo ideal para esta Navidad. Pregunta por WhatsApp la edad recomendada, disponibilidad y opciones de financiación.",
+    "specs": {
+      "Tipo": "Patineta infantil",
+      "Ruedas": "3",
+      "Colores": "Gris y rojo · Rojo y azul"
+    },
+    "pickup": true,
+    "stock": null,
+    "colors": [
+      {
+        "name": "Gris y rojo",
+        "hex": "#9AA0A6",
+        "image": "patineta-infantil-gris-roja.jpg"
+      },
+      {
+        "name": "Rojo y azul",
+        "hex": "#D62828",
+        "image": "patineta-infantil-roja-azul.jpg"
+      }
+    ],
+    "nueva": true
   }
 ];
 
