@@ -4044,7 +4044,7 @@ const PRODUCTS = [
     "category": "jugueteria",
     "subcategory": "jugueteria",
     "subcategoryLabel": "Juguetería",
-    "image": "carro-infantil-zp-3118.jpg",
+    "image": "carro-infantil-zp-3118-v2.jpg",
     "price": null,
     "compareAtPrice": null,
     "brand": null,
@@ -4476,6 +4476,95 @@ const PRODUCTS = [
     "specs": {
       "Tipo": "Cuatrimoto infantil",
       "Color": "Camuflado"
+    },
+    "pickup": true,
+    "stock": null,
+    "nueva": true
+  },
+  {
+    "id": 208,
+    "slug": "buggy-infantil-hb-851",
+    "name": "Buggy infantil HB-851",
+    "category": "jugueteria",
+    "subcategory": "jugueteria",
+    "subcategoryLabel": "Juguetería",
+    "image": "buggy-infantil-hb-851.jpg",
+    "price": null,
+    "compareAtPrice": null,
+    "brand": null,
+    "description": "Buggy infantil de dos puestos con diseño camuflado gris, barra antivuelco, defensa delantera y luces. Regalo ideal para esta Navidad. Pregunta por WhatsApp la edad recomendada, disponibilidad y opciones de financiación.",
+    "specs": {
+      "Tipo": "Buggy infantil",
+      "Referencia": "HB-851",
+      "Puestos": "2",
+      "Color": "Camuflado gris"
+    },
+    "pickup": true,
+    "stock": null,
+    "nueva": true
+  },
+  {
+    "id": 209,
+    "slug": "buggy-infantil-jl-006",
+    "name": "Buggy infantil JL-006",
+    "category": "jugueteria",
+    "subcategory": "jugueteria",
+    "subcategoryLabel": "Juguetería",
+    "image": "buggy-infantil-jl-006.jpg",
+    "price": null,
+    "compareAtPrice": null,
+    "brand": null,
+    "description": "Buggy infantil de dos puestos, fucsia y negro, con barra antivuelco, barra de luces y llantas grandes. Regalo ideal para esta Navidad. Pregunta por WhatsApp la edad recomendada, disponibilidad y opciones de financiación.",
+    "specs": {
+      "Tipo": "Buggy infantil",
+      "Referencia": "JL-006",
+      "Puestos": "2",
+      "Color": "Fucsia y negro"
+    },
+    "pickup": true,
+    "stock": null,
+    "nueva": true
+  },
+  {
+    "id": 210,
+    "slug": "moto-infantil-lq-068",
+    "name": "Moto infantil LQ-068",
+    "category": "jugueteria",
+    "subcategory": "jugueteria",
+    "subcategoryLabel": "Juguetería",
+    "image": "moto-infantil-lq-068.jpg",
+    "price": null,
+    "compareAtPrice": null,
+    "brand": null,
+    "description": "Moto infantil deportiva roja, con luces, apoyapiés y rueditas de apoyo. Regalo ideal para esta Navidad. Pregunta por WhatsApp la edad recomendada, disponibilidad y opciones de financiación.",
+    "specs": {
+      "Tipo": "Moto infantil deportiva",
+      "Referencia": "LQ-068",
+      "Color": "Rojo"
+    },
+    "gallery": [
+      "moto-infantil-lq-068.jpg",
+      "moto-infantil-lq-068-atras.jpg"
+    ],
+    "pickup": true,
+    "stock": null,
+    "nueva": true
+  },
+  {
+    "id": 211,
+    "slug": "cuatrimoto-estampada",
+    "name": "Cuatrimoto estampada",
+    "category": "jugueteria",
+    "subcategory": "jugueteria",
+    "subcategoryLabel": "Juguetería",
+    "image": "cuatrimoto-estampada.jpg",
+    "price": null,
+    "compareAtPrice": null,
+    "brand": null,
+    "description": "Cuatrimoto con diseño estampado blanco, negro y rojo, asiento con espaldar, parrilla trasera, suspensión trasera y rines rojos. Regalo ideal para esta Navidad. Pregunta por WhatsApp la edad recomendada, disponibilidad y opciones de financiación.",
+    "specs": {
+      "Tipo": "Cuatrimoto",
+      "Color": "Estampado blanco, negro y rojo"
     },
     "pickup": true,
     "stock": null,
