@@ -4295,6 +4295,68 @@ const PRODUCTS = [
       }
     ],
     "nueva": true
+  },
+  {
+    "id": 199,
+    "slug": "buggy-infantil-amarillo",
+    "name": "Buggy infantil amarillo",
+    "category": "jugueteria",
+    "subcategory": "jugueteria",
+    "subcategoryLabel": "Juguetería",
+    "image": "buggy-infantil-amarillo.jpg",
+    "price": null,
+    "compareAtPrice": null,
+    "brand": null,
+    "description": "Buggy infantil amarillo y negro, con barra antivuelco, luces delanteras y llantas grandes. Regalo ideal para esta Navidad. Pregunta por WhatsApp la edad recomendada, disponibilidad y opciones de financiación.",
+    "specs": {
+      "Tipo": "Buggy infantil",
+      "Color": "Amarillo y negro"
+    },
+    "pickup": true,
+    "stock": null,
+    "nueva": true
+  },
+  {
+    "id": 200,
+    "slug": "buggy-infantil-negro-dorado",
+    "name": "Buggy infantil negro y dorado",
+    "category": "jugueteria",
+    "subcategory": "jugueteria",
+    "subcategoryLabel": "Juguetería",
+    "image": "buggy-infantil-negro-dorado.jpg",
+    "price": null,
+    "compareAtPrice": null,
+    "brand": null,
+    "description": "Buggy infantil de dos puestos, negro con detalles dorados, amortiguadores a la vista y luces delanteras. Regalo ideal para esta Navidad. Pregunta por WhatsApp la edad recomendada, disponibilidad y opciones de financiación.",
+    "specs": {
+      "Tipo": "Buggy infantil",
+      "Puestos": "2",
+      "Color": "Negro y dorado"
+    },
+    "pickup": true,
+    "stock": null,
+    "nueva": true
+  },
+  {
+    "id": 201,
+    "slug": "carro-paseador-tr688",
+    "name": "Carro paseador TR688",
+    "category": "jugueteria",
+    "subcategory": "jugueteria",
+    "subcategoryLabel": "Juguetería",
+    "image": "carro-paseador-tr688.jpg",
+    "price": null,
+    "compareAtPrice": null,
+    "brand": null,
+    "description": "Carro paseador rosado con capota, baranda de protección y luces delanteras. Regalo ideal para esta Navidad. Pregunta por WhatsApp la edad recomendada, disponibilidad y opciones de financiación.",
+    "specs": {
+      "Tipo": "Carro paseador infantil",
+      "Referencia": "TR688",
+      "Color": "Rosado"
+    },
+    "pickup": true,
+    "stock": null,
+    "nueva": true
   }
 ];
 
