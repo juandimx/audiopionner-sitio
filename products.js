@@ -4527,6 +4527,67 @@ const PRODUCTS = [
     "pickup": true,
     "stock": null,
     "nueva": true
+  },
+  {
+    "id": 212,
+    "slug": "patineta-electrica-xiaomi",
+    "name": "Patineta eléctrica Xiaomi",
+    "category": "jugueteria",
+    "subcategory": "jugueteria",
+    "subcategoryLabel": "Juguetería",
+    "image": "patineta-electrica-xiaomi.jpg",
+    "price": null,
+    "compareAtPrice": null,
+    "brand": "Xiaomi",
+    "description": "Patineta eléctrica Xiaomi plegable, con luz delantera, freno de mano y pata de apoyo. Regalo ideal para esta Navidad. Pregunta por WhatsApp disponibilidad y opciones de financiación.",
+    "specs": {
+      "Marca": "Xiaomi",
+      "Tipo": "Patineta eléctrica plegable",
+      "Color": "Negro"
+    },
+    "pickup": true,
+    "stock": null,
+    "nueva": true
+  },
+  {
+    "id": 213,
+    "slug": "patineta-electrica-suspension",
+    "name": "Patineta eléctrica con suspensión",
+    "category": "jugueteria",
+    "subcategory": "jugueteria",
+    "subcategoryLabel": "Juguetería",
+    "image": "patineta-electrica-suspension.jpg",
+    "price": null,
+    "compareAtPrice": null,
+    "brand": null,
+    "description": "Patineta eléctrica con suspensión delantera, luces LED en la base y pantalla en el manubrio. Regalo ideal para esta Navidad. Pregunta por WhatsApp disponibilidad y opciones de financiación.",
+    "specs": {
+      "Tipo": "Patineta eléctrica",
+      "Color": "Plateado y negro"
+    },
+    "pickup": true,
+    "stock": null,
+    "nueva": true
+  },
+  {
+    "id": 214,
+    "slug": "patineta-electrica-asiento-luces",
+    "name": "Patineta eléctrica con asiento y luces",
+    "category": "jugueteria",
+    "subcategory": "jugueteria",
+    "subcategoryLabel": "Juguetería",
+    "image": "patineta-electrica-asiento-luces.jpg",
+    "price": null,
+    "compareAtPrice": null,
+    "brand": null,
+    "description": "Patineta eléctrica con asiento, doble suspensión delantera, llantas todo terreno, farolas delanteras y luces LED de colores. Regalo ideal para esta Navidad. Pregunta por WhatsApp disponibilidad y opciones de financiación.",
+    "specs": {
+      "Tipo": "Patineta eléctrica con asiento",
+      "Color": "Negro"
+    },
+    "pickup": true,
+    "stock": null,
+    "nueva": true
   }
 ];
 
