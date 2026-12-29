@@ -28,7 +28,7 @@
   <div class="section-head" style="margin-bottom:10px;">
     <div>
       <h1 id="pageTitle" style="font-size:clamp(1.8rem,3vw,2.6rem);">Muebles</h1>
-      <p id="pageSubtitle" style="color:var(--text-muted); margin-top:6px;">Salas, comedores, camas, colchones, closets, tocadores y más.</p>
+      <p id="pageSubtitle" style="color:var(--text-muted); margin-top:6px;">Salas, comedores, camas, colchones, closets, tocadores, neveras, lavadoras, juguetería y más.</p>
     </div>
   </div>
 
@@ -70,6 +70,9 @@ const SUBCATS = [
   { key: "organizadores", label: "Organizadores y Gaveteros" },
   { key: "consolas", label: "Consolas" },
   { key: "centro-mesa", label: "Centro de Mesa" },
+  { key: "neveras", label: "Neveras" },
+  { key: "lavadoras", label: "Lavadoras" },
+  { key: "jugueteria", label: "Juguetería" },
 ];
 
 function getParam(name){
@@ -97,7 +100,7 @@ function setSub(key){
 }
 
 function renderGrid(){
-  let list = PRODUCTS.filter(p => p.category === "muebles" && (currentSub === "all" || p.subcategory === currentSub));
+  let list = PRODUCTS.filter(p => (currentSub === "all" || p.subcategory === currentSub));
   if(promoOnly) list = list.filter(p => p.compareAtPrice);
 
   // Los productos sin precio (por cotizar) siempre quedan al final al ordenar por precio

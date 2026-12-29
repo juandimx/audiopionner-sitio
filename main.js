@@ -226,7 +226,9 @@ function renderHeader() {
     ["muebles.html?sub=camas", "Camas"],
     ["muebles.html?sub=closets", "Closets"],
     ["muebles.html?sub=colchones", "Colchones"],
-    ["muebles.html?promo=1", "Promociones"],
+    ["muebles.html?sub=neveras", "Neveras"],
+    ["muebles.html?sub=lavadoras", "Lavadoras"],
+    ["muebles.html?sub=jugueteria", "Juguetería"],
     ["tiendas.html", "Tiendas"],
   ];
   const navLinks = links.map(([href, label]) => `<a href="${base}${href}">${label}</a>`).join("");
