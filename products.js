@@ -779,6 +779,69 @@ const PRODUCTS = [
     "cutout": "cutouts/cama-sharlote.webp"
   },
   {
+    "id": 38,
+    "slug": "comedor-reina-6-puestos",
+    "name": "Comedor Reina 6 Puestos",
+    "category": "muebles",
+    "subcategory": "comedor",
+    "subcategoryLabel": "Juegos de Comedor",
+    "image": "comedor-reina-6p.jpg",
+    "price": null,
+    "compareAtPrice": null,
+    "brand": "AudioPionner",
+    "description": "Juego de comedor 6 puestos. Elegante, ideal para espacios grandes. Estructura resistente y acabados finos.",
+    "specs": {
+      "Puestos": "6",
+      "Material": "Madera / MDF + tapizado",
+      "Garantía": "12 meses"
+    },
+    "pickup": true,
+    "stock": 5,
+    "cutout": "cutouts/comedor-reina-6p.webp"
+  },
+  {
+    "id": 39,
+    "slug": "comedor-reiber-4-puestos",
+    "name": "Comedor Reiber 4 Puestos",
+    "category": "muebles",
+    "subcategory": "comedor",
+    "subcategoryLabel": "Juegos de Comedor",
+    "image": "comedor-reiber-4p-a.jpg",
+    "price": null,
+    "compareAtPrice": null,
+    "brand": "AudioPionner",
+    "description": "Juego de comedor 4 puestos. Elegante, ideal para espacios pequeños. Estructura resistente y acabados finos.",
+    "specs": {
+      "Puestos": "4",
+      "Material": "Madera / MDF + tapizado",
+      "Garantía": "12 meses"
+    },
+    "pickup": true,
+    "stock": 5,
+    "cutout": "cutouts/comedor-reiber-4p-a.webp"
+  },
+  {
+    "id": 40,
+    "slug": "comedor-reiber-4-puestos-roble",
+    "name": "Comedor Reiber 4 Puestos (Roble)",
+    "category": "muebles",
+    "subcategory": "comedor",
+    "subcategoryLabel": "Juegos de Comedor",
+    "image": "comedor-reiber-4p-b.jpg",
+    "price": null,
+    "compareAtPrice": null,
+    "brand": "AudioPionner",
+    "description": "Juego de comedor 4 puestos. Elegante, ideal para espacios pequeños. Estructura resistente y acabados finos.",
+    "specs": {
+      "Puestos": "4",
+      "Material": "Madera / MDF + tapizado",
+      "Garantía": "12 meses"
+    },
+    "pickup": true,
+    "stock": 5,
+    "cutout": "cutouts/comedor-reiber-4p-b.webp"
+  },
+  {
     "id": 43,
     "slug": "comedor-lisboa",
     "name": "Comedor Lisboa",
@@ -842,6 +905,27 @@ const PRODUCTS = [
     "cutout": "cutouts/comedor-lisboa-c.webp"
   },
   {
+    "id": 46,
+    "slug": "comedor-panal",
+    "name": "Comedor Panal",
+    "category": "muebles",
+    "subcategory": "comedor",
+    "subcategoryLabel": "Juegos de Comedor",
+    "image": "comedor-panal.jpg",
+    "price": null,
+    "compareAtPrice": null,
+    "brand": "AudioPionner",
+    "description": "Juego de comedor 4 puestos. Elegante, ideal para espacios pequeños. Estructura resistente y acabados finos.",
+    "specs": {
+      "Puestos": "4",
+      "Material": "Madera / MDF + tapizado",
+      "Garantía": "12 meses"
+    },
+    "pickup": true,
+    "stock": 5,
+    "cutout": "cutouts/comedor-panal.webp"
+  },
+  {
     "id": 47,
     "slug": "comedor-lisboa-mesa-redonda",
     "name": "Comedor Lisboa Mesa Redonda",
@@ -861,6 +945,27 @@ const PRODUCTS = [
     "pickup": true,
     "stock": 5,
     "cutout": "cutouts/comedor-lisboa-redonda.webp"
+  },
+  {
+    "id": 48,
+    "slug": "comedor-capi",
+    "name": "Comedor Capi",
+    "category": "muebles",
+    "subcategory": "comedor",
+    "subcategoryLabel": "Juegos de Comedor",
+    "image": "comedor-capi.jpg",
+    "price": null,
+    "compareAtPrice": null,
+    "brand": "AudioPionner",
+    "description": "Juego de comedor 4 puestos. Elegante, ideal para espacios pequeños. Estructura resistente y acabados finos.",
+    "specs": {
+      "Puestos": "4",
+      "Material": "Madera / MDF + tapizado",
+      "Garantía": "12 meses"
+    },
+    "pickup": true,
+    "stock": 5,
+    "cutout": "cutouts/comedor-capi.webp"
   },
   {
     "id": 49,
@@ -926,6 +1031,90 @@ const PRODUCTS = [
     "cutout": "cutouts/comedor-aragon-6p.webp"
   },
   {
+    "id": 52,
+    "slug": "comedor-danna-6-puestos",
+    "name": "Comedor Danna 6 Puestos",
+    "category": "muebles",
+    "subcategory": "comedor",
+    "subcategoryLabel": "Juegos de Comedor",
+    "image": "comedor-danna-6p.jpg",
+    "price": null,
+    "compareAtPrice": null,
+    "brand": "AudioPionner",
+    "description": "Juego de comedor 6 puestos. Elegante, ideal para espacios grandes. Estructura resistente y acabados finos.",
+    "specs": {
+      "Puestos": "6",
+      "Material": "Madera / MDF + tapizado",
+      "Garantía": "12 meses"
+    },
+    "pickup": true,
+    "stock": 5,
+    "cutout": "cutouts/comedor-danna-6p.webp"
+  },
+  {
+    "id": 53,
+    "slug": "comedor-bruno-6-puestos",
+    "name": "Comedor Bruno 6 Puestos",
+    "category": "muebles",
+    "subcategory": "comedor",
+    "subcategoryLabel": "Juegos de Comedor",
+    "image": "comedor-bruno-6p.jpg",
+    "price": null,
+    "compareAtPrice": null,
+    "brand": "AudioPionner",
+    "description": "Juego de comedor 6 puestos. Elegante, ideal para espacios grandes. Estructura resistente y acabados finos.",
+    "specs": {
+      "Puestos": "6",
+      "Material": "Madera / MDF + tapizado",
+      "Garantía": "12 meses"
+    },
+    "pickup": true,
+    "stock": 5,
+    "cutout": "cutouts/comedor-bruno-6p.webp"
+  },
+  {
+    "id": 54,
+    "slug": "comedor-danna-4-puestos",
+    "name": "Comedor Danna 4 Puestos",
+    "category": "muebles",
+    "subcategory": "comedor",
+    "subcategoryLabel": "Juegos de Comedor",
+    "image": "comedor-danna-4p.jpg",
+    "price": null,
+    "compareAtPrice": null,
+    "brand": "AudioPionner",
+    "description": "Juego de comedor 4 puestos. Elegante, ideal para espacios pequeños. Estructura resistente y acabados finos.",
+    "specs": {
+      "Puestos": "4",
+      "Material": "Madera / MDF + tapizado",
+      "Garantía": "12 meses"
+    },
+    "pickup": true,
+    "stock": 5,
+    "cutout": "cutouts/comedor-danna-4p.webp"
+  },
+  {
+    "id": 55,
+    "slug": "comedor-reina-4-puestos",
+    "name": "Comedor Reina 4 Puestos",
+    "category": "muebles",
+    "subcategory": "comedor",
+    "subcategoryLabel": "Juegos de Comedor",
+    "image": "comedor-reina-4p.jpg",
+    "price": null,
+    "compareAtPrice": null,
+    "brand": "AudioPionner",
+    "description": "Juego de comedor 4 puestos. Elegante, ideal para espacios pequeños. Estructura resistente y acabados finos.",
+    "specs": {
+      "Puestos": "4",
+      "Material": "Madera / MDF + tapizado",
+      "Garantía": "12 meses"
+    },
+    "pickup": true,
+    "stock": 5,
+    "cutout": "cutouts/comedor-reina-4p.webp"
+  },
+  {
     "id": 56,
     "slug": "comedor-tainer",
     "name": "Comedor Tainer",
@@ -959,6 +1148,27 @@ const PRODUCTS = [
         "cutout": "cutouts/comedor-tainer.webp"
       }
     ]
+  },
+  {
+    "id": 57,
+    "slug": "comedor-bruno-4-puestos",
+    "name": "Comedor Bruno 4 Puestos",
+    "category": "muebles",
+    "subcategory": "comedor",
+    "subcategoryLabel": "Juegos de Comedor",
+    "image": "comedor-bruno-4p.jpg",
+    "price": null,
+    "compareAtPrice": null,
+    "brand": "AudioPionner",
+    "description": "Juego de comedor 4 puestos. Elegante, ideal para espacios pequeños. Estructura resistente y acabados finos.",
+    "specs": {
+      "Puestos": "4",
+      "Material": "Madera / MDF + tapizado",
+      "Garantía": "12 meses"
+    },
+    "pickup": true,
+    "stock": 5,
+    "cutout": "cutouts/comedor-bruno-4p.webp"
   },
   {
     "id": 58,
@@ -1001,6 +1211,27 @@ const PRODUCTS = [
     "pickup": true,
     "stock": 5,
     "cutout": "cutouts/comedor-reina-isabella.webp"
+  },
+  {
+    "id": 60,
+    "slug": "comedor-camila-mesa-redonda",
+    "name": "Comedor Camila Mesa Redonda",
+    "category": "muebles",
+    "subcategory": "comedor",
+    "subcategoryLabel": "Juegos de Comedor",
+    "image": "comedor-camila.jpg",
+    "price": null,
+    "compareAtPrice": null,
+    "brand": "AudioPionner",
+    "description": "Juego de comedor 4 puestos. Elegante, ideal para espacios pequeños. Estructura resistente y acabados finos.",
+    "specs": {
+      "Puestos": "4",
+      "Material": "Madera / MDF + tapizado",
+      "Garantía": "12 meses"
+    },
+    "pickup": true,
+    "stock": 5,
+    "cutout": "cutouts/comedor-camila.webp"
   },
   {
     "id": 61,
