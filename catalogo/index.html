@@ -51,7 +51,7 @@ a:focus-visible, button:focus-visible{ outline:2px solid var(--navy); outline-of
 .top .show-m{ display:none; }
 
 /* ---------- Hero ---------- */
-.hero{ position:relative; height:max(660px, min(100svh, 880px)); overflow:hidden; overflow:clip; isolation:isolate; color:#fff; }
+.hero{ position:relative; height:max(620px, min(calc(100svh - 60px), 820px)); overflow:hidden; overflow:clip; isolation:isolate; color:#fff; }
 .hero-bg{ position:absolute; inset:-20px; z-index:-2; background:url('../landing/hero-bg.webp') center 40%/cover no-repeat; transform:scale(1.02); }
 .hero::before{ content:""; position:absolute; inset:0; z-index:-1;
   background:linear-gradient(180deg, rgba(38,28,18,.42) 0%, rgba(38,28,18,.08) 42%, rgba(38,28,18,0) 60%, rgba(38,28,18,.28) 100%); }
@@ -204,7 +204,7 @@ footer img{ height:36px; width:auto; }
 
 
 /* ---------- Banner catálogo ---------- */
-.catbar{ background:#0B0B0B; border-bottom:1px solid rgba(255,255,255,.08); }
+.catbar{ position:sticky; top:0; z-index:40; background:#0B0B0B; border-bottom:1px solid rgba(255,255,255,.08); }
 .catbar .wrap{ display:flex; gap:8px; overflow-x:auto; padding-top:14px; padding-bottom:14px; scrollbar-width:none; }
 .catbar .wrap::-webkit-scrollbar{ display:none; }
 .catbar a{ flex:0 0 auto; color:#fff; font-size:.82rem; font-weight:700; text-transform:uppercase; letter-spacing:.04em; padding:9px 16px; border:1px solid rgba(255,255,255,.28); border-radius:999px; white-space:nowrap; }
