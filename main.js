@@ -6,7 +6,7 @@
 const STORE_INFO = {
   whatsapp: "573163845802",
   phone: "316 384 5802",
-  manager: "Sr. Carlos Rodríguez",
+  manager: "Jesús David Rodríguez",
   stores: [
     { city: "Santa Marta", address: "Cra 5ta con Calle 13" },
     { city: "Santa Marta", address: "Cra 5ta con Calle 11 y 12" },
