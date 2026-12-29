@@ -2489,6 +2489,30 @@ const PRODUCTS = [
     "cutout": "cutouts/comedor-eclis.webp"
   },
   {
+    "id": 216,
+    "slug": "comedor-nube-4-puestos",
+    "name": "Comedor Nube 4 Puestos",
+    "category": "muebles",
+    "subcategory": "comedor",
+    "subcategoryLabel": "Juegos de Comedor",
+    "image": "comedor-nube-4p.jpg",
+    "price": null,
+    "compareAtPrice": null,
+    "brand": "AudioPionner",
+    "description": "Nueva colección. Comedor de mesa cuadrada con cubierta blanca brillante y base de listones en madera, con 4 sillas tapizadas en tela beige de espaldar redondo y estructura en tono champaña. Moderno, cálido y muy cómodo.",
+    "specs": {
+      "Puestos": "4",
+      "Mesa": "Cuadrada, cubierta blanca brillante",
+      "Base": "Listones de madera",
+      "Sillas": "Tapizadas beige con espaldar redondo y estructura tono champaña",
+      "Medidas": "Consultar en tienda",
+      "Garantía": "12 meses"
+    },
+    "pickup": true,
+    "stock": null,
+    "nueva": true
+  },
+  {
     "id": 215,
     "slug": "comedor-genova-4-puestos",
     "name": "Comedor Génova 4 Puestos",
