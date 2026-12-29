@@ -204,6 +204,13 @@ footer img{ height:36px; width:auto; }
 
 
 /* ---------- Banner catálogo ---------- */
+.catbar{ background:#0B0B0B; border-bottom:1px solid rgba(255,255,255,.08); }
+.catbar .wrap{ display:flex; gap:8px; overflow-x:auto; padding-top:14px; padding-bottom:14px; scrollbar-width:none; }
+.catbar .wrap::-webkit-scrollbar{ display:none; }
+.catbar a{ flex:0 0 auto; color:#fff; font-size:.82rem; font-weight:700; text-transform:uppercase; letter-spacing:.04em; padding:9px 16px; border:1px solid rgba(255,255,255,.28); border-radius:999px; white-space:nowrap; }
+.catbar a:hover{ background:#fff; color:#09447E; }
+.cb-all{ background:#fff; display:flex; align-items:center; justify-content:center; }
+.cb-all span{ position:static; background:none; color:#09447E; font-size:.9rem; text-align:center; padding:8px; }
 .catban{ background:#09447E; color:#fff; }
 .catban .wrap{ display:grid; grid-template-columns:1fr 1.25fr; gap:48px; align-items:center; padding-top:70px; padding-bottom:70px; }
 .catban .kick{ color:#FFB4B5; }
@@ -276,12 +283,12 @@ footer img{ height:36px; width:auto; }
   <div class="wrap">
     <nav class="l" aria-label="Principal">
       <a href="#" aria-current="page">inicio</a>
-      <a class="catlink" href="muebles.html">ver catálogo</a>
+      <a class="catlink" href="#catalogo">ver catálogo</a>
       <a href="tiendas.html">tiendas</a>
     </nav>
     <a class="logo" href="#" aria-label="AudioPionner, inicio"><img src="../landing/logo-white.png" alt="AudioPionner"></a>
     <nav class="r" aria-label="Secundario">
-      <a class="show-m catlink" href="muebles.html">ver catálogo</a>
+      <a class="show-m catlink" href="#catalogo">ver catálogo</a>
       <a class="hide-m" href="https://wa.me/573117600365?text=Hola%20AudioPionner%2C%20quiero%20cotizar%20un%20mueble.">cotizar</a>
       
     </nav>
@@ -311,6 +318,35 @@ footer img{ height:36px; width:auto; }
   </div>
 </section>
 
+<nav class="catbar" aria-label="Lo que tenemos">
+  <div class="wrap"><a href="muebles.html?sub=sala">Salas</a><a href="muebles.html?sub=comedor">Comedores</a><a href="muebles.html?sub=camas">Camas</a><a href="muebles.html?sub=colchones">Colchones</a><a href="muebles.html?sub=closets">Closets</a><a href="muebles.html?sub=tocadores">Tocadores</a><a href="muebles.html?sub=centro-mesa">Mesas de centro</a><a href="muebles.html?sub=consolas">Bifés y espejos</a><a href="neveras.html">Neveras</a><a href="lavadoras.html">Lavadoras</a><a href="jugueteria.html">Juguetería</a></div>
+</nav>
+
+<section class="catban" id="catalogo">
+  <div class="wrap">
+    <div class="cb-copy">
+      <div class="kick">Todo lo que tenemos</div>
+      <h2>Soluciones para<br><b>todo tu hogar</b></h2>
+      <p>Muebles, camas y colchones, closets y tocadores, neveras, lavadoras y juguetería. Elige una sección y mira todo lo que tenemos en nuestras sedes de Santa Marta y Ciénaga.</p>
+      <a class="cb-btn" href="muebles.html">Ver todo el catálogo <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    </div>
+    <div class="cb-tiles">
+      <a class="cb-tile" href="muebles.html?sub=sala"><img src="../landing/ct-sala.webp" alt="" loading="lazy"><span>Salas</span></a>
+      <a class="cb-tile" href="muebles.html?sub=comedor"><img src="../landing/ct-comedor.webp" alt="" loading="lazy"><span>Comedores</span></a>
+      <a class="cb-tile" href="muebles.html?sub=camas"><img src="../landing/ct-cama.webp" alt="" loading="lazy"><span>Camas</span></a>
+      <a class="cb-tile" href="muebles.html?sub=colchones"><img src="../landing/ct-colchon.webp" alt="" loading="lazy"><span>Colchones</span></a>
+      <a class="cb-tile" href="muebles.html?sub=closets"><img src="../landing/ct-closet.webp" alt="" loading="lazy"><span>Closets</span></a>
+      <a class="cb-tile" href="muebles.html?sub=tocadores"><img src="../landing/ct-tocador.webp" alt="" loading="lazy"><span>Tocadores</span></a>
+      <a class="cb-tile" href="muebles.html?sub=centro-mesa"><img src="../landing/ct-mesa.webp" alt="" loading="lazy"><span>Mesas de centro</span></a>
+      <a class="cb-tile" href="muebles.html?sub=consolas"><img src="../landing/ct-bife.webp" alt="" loading="lazy"><span>Bifés y espejos</span></a>
+      <a class="cb-tile" href="neveras.html"><img src="../landing/ct-nevera.webp" alt="" loading="lazy"><span>Neveras</span></a>
+      <a class="cb-tile" href="lavadoras.html"><img src="../landing/ct-lavadora.webp" alt="" loading="lazy"><span>Lavadoras</span></a>
+      <a class="cb-tile" href="jugueteria.html"><img src="../landing/ct-jugueteria.webp" alt="" loading="lazy"><span>Juguetería</span></a>
+      <a class="cb-tile cb-all" href="muebles.html"><span>Ver todo<br>el catálogo →</span></a>
+    </div>
+  </div>
+</section>
+
 
 <section class="nc" id="nuevos">
   <div class="wrap">
@@ -331,26 +367,6 @@ footer img{ height:36px; width:auto; }
   </div>
 </section>
 
-<section class="catban" id="catalogo">
-  <div class="wrap">
-    <div class="cb-copy">
-      <div class="kick">Catálogo completo</div>
-      <h2>Mira todo<br><b>nuestro catálogo</b></h2>
-      <p>Salas, comedores, camas, colchones, closets, tocadores, mesas de centro y más. Todo organizado por secciones para que encuentres rápido lo que buscas.</p>
-      <a class="cb-btn" href="muebles.html">Ver todo el catálogo <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-    </div>
-    <div class="cb-tiles">
-      <a class="cb-tile" href="muebles.html?sub=sala"><img src="../landing/ct-sala.webp" alt="" loading="lazy"><span>Salas</span></a>
-      <a class="cb-tile" href="muebles.html?sub=comedor"><img src="../landing/ct-comedor.webp" alt="" loading="lazy"><span>Comedores</span></a>
-      <a class="cb-tile" href="muebles.html?sub=camas"><img src="../landing/ct-cama.webp" alt="" loading="lazy"><span>Camas</span></a>
-      <a class="cb-tile" href="muebles.html?sub=colchones"><img src="../landing/ct-colchon.webp" alt="" loading="lazy"><span>Colchones</span></a>
-      <a class="cb-tile" href="muebles.html?sub=closets"><img src="../landing/ct-closet.webp" alt="" loading="lazy"><span>Closets</span></a>
-      <a class="cb-tile" href="muebles.html?sub=tocadores"><img src="../landing/ct-tocador.webp" alt="" loading="lazy"><span>Tocadores</span></a>
-      <a class="cb-tile" href="muebles.html?sub=centro-mesa"><img src="../landing/ct-mesa.webp" alt="" loading="lazy"><span>Mesas de centro</span></a>
-      <a class="cb-tile" href="muebles.html?sub=consolas"><img src="../landing/ct-bife.webp" alt="" loading="lazy"><span>Bifés y espejos</span></a>
-    </div>
-  </div>
-</section>
 
 <section class="mat" id="colchones">
   <div class="wrap">
