@@ -842,48 +842,6 @@ const PRODUCTS = [
     "cutout": "cutouts/comedor-reiber-4p-b.webp"
   },
   {
-    "id": 41,
-    "slug": "comedor-maderplus",
-    "name": "Comedor Maderplus",
-    "category": "muebles",
-    "subcategory": "comedor",
-    "subcategoryLabel": "Juegos de Comedor",
-    "image": "comedor-maderplus-a.jpg",
-    "price": null,
-    "compareAtPrice": null,
-    "brand": "AudioPionner",
-    "description": "Juego de comedor 4 puestos. Elegante, ideal para espacios pequeños. Estructura resistente y acabados finos.",
-    "specs": {
-      "Puestos": "4",
-      "Material": "Madera / MDF + tapizado",
-      "Garantía": "12 meses"
-    },
-    "pickup": true,
-    "stock": 5,
-    "cutout": "cutouts/comedor-maderplus-a.webp"
-  },
-  {
-    "id": 42,
-    "slug": "comedor-maderplus-nogal",
-    "name": "Comedor Maderplus (Nogal)",
-    "category": "muebles",
-    "subcategory": "comedor",
-    "subcategoryLabel": "Juegos de Comedor",
-    "image": "comedor-maderplus-b.jpg",
-    "price": null,
-    "compareAtPrice": null,
-    "brand": "AudioPionner",
-    "description": "Juego de comedor 4 puestos. Elegante, ideal para espacios pequeños. Estructura resistente y acabados finos.",
-    "specs": {
-      "Puestos": "4",
-      "Material": "Madera / MDF + tapizado",
-      "Garantía": "12 meses"
-    },
-    "pickup": true,
-    "stock": 5,
-    "cutout": "cutouts/comedor-maderplus-b.webp"
-  },
-  {
     "id": 43,
     "slug": "comedor-lisboa",
     "name": "Comedor Lisboa",
