@@ -464,27 +464,6 @@ const PRODUCTS = [
     "cutout": "cutouts/sala-nube.webp"
   },
   {
-    "id": 23,
-    "slug": "cama-sandra",
-    "name": "Cama Sandra",
-    "category": "muebles",
-    "subcategory": "camas",
-    "subcategoryLabel": "Camas",
-    "image": "cama-sandra.jpg",
-    "price": null,
-    "compareAtPrice": null,
-    "brand": "AudioPionner",
-    "description": "Disponible en todas las medidas: 1m, 1.20m, 1.40m, 1.60m y 2x2m. Estructura reforzada y tapizado elegante.",
-    "specs": {
-      "Medidas disponibles": "1m · 1.20m · 1.40m · 1.60m · 2x2m",
-      "Material": "Madera + tapizado",
-      "Garantía": "12 meses"
-    },
-    "pickup": true,
-    "stock": 8,
-    "cutout": "cutouts/cama-sandra.webp"
-  },
-  {
     "id": 24,
     "slug": "cama-habana",
     "name": "Cama Habana",
@@ -504,27 +483,6 @@ const PRODUCTS = [
     "pickup": true,
     "stock": 8,
     "cutout": "cutouts/cama-habana.webp"
-  },
-  {
-    "id": 25,
-    "slug": "cama-luciana",
-    "name": "Cama Luciana",
-    "category": "muebles",
-    "subcategory": "camas",
-    "subcategoryLabel": "Camas",
-    "image": "cama-luciana.jpg",
-    "price": null,
-    "compareAtPrice": null,
-    "brand": "AudioPionner",
-    "description": "Disponible en todas las medidas: 1m, 1.20m, 1.40m, 1.60m y 2x2m. Estructura reforzada y tapizado elegante.",
-    "specs": {
-      "Medidas disponibles": "1m · 1.20m · 1.40m · 1.60m · 2x2m",
-      "Material": "Madera + tapizado",
-      "Garantía": "12 meses"
-    },
-    "pickup": true,
-    "stock": 8,
-    "cutout": "cutouts/cama-luciana.webp"
   },
   {
     "id": 26,
@@ -611,48 +569,6 @@ const PRODUCTS = [
     "cutout": "cutouts/cama-imperial.webp"
   },
   {
-    "id": 30,
-    "slug": "cama-marbella",
-    "name": "Cama Marbella",
-    "category": "muebles",
-    "subcategory": "camas",
-    "subcategoryLabel": "Camas",
-    "image": "cama-marbella.jpg",
-    "price": null,
-    "compareAtPrice": null,
-    "brand": "AudioPionner",
-    "description": "Disponible en todas las medidas: 1m, 1.20m, 1.40m, 1.60m y 2x2m. Estructura reforzada y tapizado elegante.",
-    "specs": {
-      "Medidas disponibles": "1m · 1.20m · 1.40m · 1.60m · 2x2m",
-      "Material": "Madera + tapizado",
-      "Garantía": "12 meses"
-    },
-    "pickup": true,
-    "stock": 8,
-    "cutout": "cutouts/cama-marbella.webp"
-  },
-  {
-    "id": 31,
-    "slug": "cama-bilbao",
-    "name": "Cama Bilbao",
-    "category": "muebles",
-    "subcategory": "camas",
-    "subcategoryLabel": "Camas",
-    "image": "cama-bilbao.jpg",
-    "price": null,
-    "compareAtPrice": null,
-    "brand": "AudioPionner",
-    "description": "Disponible en todas las medidas: 1m, 1.20m, 1.40m, 1.60m y 2x2m. Estructura reforzada y tapizado elegante.",
-    "specs": {
-      "Medidas disponibles": "1m · 1.20m · 1.40m · 1.60m · 2x2m",
-      "Material": "Madera + tapizado",
-      "Garantía": "12 meses"
-    },
-    "pickup": true,
-    "stock": 8,
-    "cutout": "cutouts/cama-bilbao.webp"
-  },
-  {
     "id": 32,
     "slug": "cama-nocheros-dorada",
     "name": "Cama + Nocheros (Dorada)",
@@ -737,76 +653,13 @@ const PRODUCTS = [
     "cutout": "cutouts/cama-nube.webp"
   },
   {
-    "id": 36,
-    "slug": "cama-emely",
-    "name": "Cama Emely",
-    "category": "muebles",
-    "subcategory": "camas",
-    "subcategoryLabel": "Camas",
-    "image": "cama-emely.jpg",
-    "price": null,
-    "compareAtPrice": null,
-    "brand": "AudioPionner",
-    "description": "Disponible en todas las medidas: 1m, 1.20m, 1.40m, 1.60m y 2x2m. Estructura reforzada y tapizado elegante.",
-    "specs": {
-      "Medidas disponibles": "1m · 1.20m · 1.40m · 1.60m · 2x2m",
-      "Material": "Madera + tapizado",
-      "Garantía": "12 meses"
-    },
-    "pickup": true,
-    "stock": 8,
-    "cutout": "cutouts/cama-emely.webp"
-  },
-  {
-    "id": 37,
-    "slug": "cama-sharlote",
-    "name": "Cama Sharlote",
-    "category": "muebles",
-    "subcategory": "camas",
-    "subcategoryLabel": "Camas",
-    "image": "cama-sharlote.jpg",
-    "price": null,
-    "compareAtPrice": null,
-    "brand": "AudioPionner",
-    "description": "Disponible en todas las medidas: 1m, 1.20m, 1.40m, 1.60m y 2x2m. Estructura reforzada y tapizado elegante.",
-    "specs": {
-      "Medidas disponibles": "1m · 1.20m · 1.40m · 1.60m · 2x2m",
-      "Material": "Madera + tapizado",
-      "Garantía": "12 meses"
-    },
-    "pickup": true,
-    "stock": 8,
-    "cutout": "cutouts/cama-sharlote.webp"
-  },
-  {
-    "id": 38,
-    "slug": "comedor-reina-6-puestos",
-    "name": "Comedor Reina 6 Puestos",
+    "id": 41,
+    "slug": "comedor-maderplus",
+    "name": "Comedor Maderplus",
     "category": "muebles",
     "subcategory": "comedor",
     "subcategoryLabel": "Juegos de Comedor",
-    "image": "comedor-reina-6p.jpg",
-    "price": null,
-    "compareAtPrice": null,
-    "brand": "AudioPionner",
-    "description": "Juego de comedor 6 puestos. Elegante, ideal para espacios grandes. Estructura resistente y acabados finos.",
-    "specs": {
-      "Puestos": "6",
-      "Material": "Madera / MDF + tapizado",
-      "Garantía": "12 meses"
-    },
-    "pickup": true,
-    "stock": 5,
-    "cutout": "cutouts/comedor-reina-6p.webp"
-  },
-  {
-    "id": 39,
-    "slug": "comedor-reiber-4-puestos",
-    "name": "Comedor Reiber 4 Puestos",
-    "category": "muebles",
-    "subcategory": "comedor",
-    "subcategoryLabel": "Juegos de Comedor",
-    "image": "comedor-reiber-4p-a.jpg",
+    "image": "comedor-maderplus-a.jpg",
     "price": null,
     "compareAtPrice": null,
     "brand": "AudioPionner",
@@ -818,16 +671,16 @@ const PRODUCTS = [
     },
     "pickup": true,
     "stock": 5,
-    "cutout": "cutouts/comedor-reiber-4p-a.webp"
+    "cutout": "cutouts/comedor-maderplus-a.webp"
   },
   {
-    "id": 40,
-    "slug": "comedor-reiber-4-puestos-roble",
-    "name": "Comedor Reiber 4 Puestos (Roble)",
+    "id": 42,
+    "slug": "comedor-maderplus-nogal",
+    "name": "Comedor Maderplus (Nogal)",
     "category": "muebles",
     "subcategory": "comedor",
     "subcategoryLabel": "Juegos de Comedor",
-    "image": "comedor-reiber-4p-b.jpg",
+    "image": "comedor-maderplus-b.jpg",
     "price": null,
     "compareAtPrice": null,
     "brand": "AudioPionner",
@@ -839,7 +692,7 @@ const PRODUCTS = [
     },
     "pickup": true,
     "stock": 5,
-    "cutout": "cutouts/comedor-reiber-4p-b.webp"
+    "cutout": "cutouts/comedor-maderplus-b.webp"
   },
   {
     "id": 43,
@@ -884,72 +737,9 @@ const PRODUCTS = [
     "cutout": "cutouts/comedor-lisboa-b.webp"
   },
   {
-    "id": 45,
-    "slug": "comedor-lisboa-gris",
-    "name": "Comedor Lisboa (Gris)",
-    "category": "muebles",
-    "subcategory": "comedor",
-    "subcategoryLabel": "Juegos de Comedor",
-    "image": "comedor-lisboa-c.jpg",
-    "price": null,
-    "compareAtPrice": null,
-    "brand": "AudioPionner",
-    "description": "Juego de comedor 4 puestos. Elegante, ideal para espacios pequeños. Estructura resistente y acabados finos.",
-    "specs": {
-      "Puestos": "4",
-      "Material": "Madera / MDF + tapizado",
-      "Garantía": "12 meses"
-    },
-    "pickup": true,
-    "stock": 5,
-    "cutout": "cutouts/comedor-lisboa-c.webp"
-  },
-  {
-    "id": 46,
-    "slug": "comedor-panal",
-    "name": "Comedor Panal",
-    "category": "muebles",
-    "subcategory": "comedor",
-    "subcategoryLabel": "Juegos de Comedor",
-    "image": "comedor-panal.jpg",
-    "price": null,
-    "compareAtPrice": null,
-    "brand": "AudioPionner",
-    "description": "Juego de comedor 4 puestos. Elegante, ideal para espacios pequeños. Estructura resistente y acabados finos.",
-    "specs": {
-      "Puestos": "4",
-      "Material": "Madera / MDF + tapizado",
-      "Garantía": "12 meses"
-    },
-    "pickup": true,
-    "stock": 5,
-    "cutout": "cutouts/comedor-panal.webp"
-  },
-  {
-    "id": 47,
-    "slug": "comedor-lisboa-mesa-redonda",
-    "name": "Comedor Lisboa Mesa Redonda",
-    "category": "muebles",
-    "subcategory": "comedor",
-    "subcategoryLabel": "Juegos de Comedor",
-    "image": "comedor-lisboa-redonda.jpg",
-    "price": null,
-    "compareAtPrice": null,
-    "brand": "AudioPionner",
-    "description": "Juego de comedor 4 puestos. Elegante, ideal para espacios pequeños. Estructura resistente y acabados finos.",
-    "specs": {
-      "Puestos": "4",
-      "Material": "Madera / MDF + tapizado",
-      "Garantía": "12 meses"
-    },
-    "pickup": true,
-    "stock": 5,
-    "cutout": "cutouts/comedor-lisboa-redonda.webp"
-  },
-  {
     "id": 48,
     "slug": "comedor-capi",
-    "name": "Comedor Capi",
+    "name": "Comedor Capi 6 Puestos",
     "category": "muebles",
     "subcategory": "comedor",
     "subcategoryLabel": "Juegos de Comedor",
@@ -959,7 +749,7 @@ const PRODUCTS = [
     "brand": "AudioPionner",
     "description": "Juego de comedor 4 puestos. Elegante, ideal para espacios pequeños. Estructura resistente y acabados finos.",
     "specs": {
-      "Puestos": "4",
+      "Puestos": "6",
       "Material": "Madera / MDF + tapizado",
       "Garantía": "12 meses"
     },
@@ -987,132 +777,6 @@ const PRODUCTS = [
     "pickup": true,
     "stock": 5,
     "cutout": "cutouts/comedor-isabella.webp"
-  },
-  {
-    "id": 50,
-    "slug": "comedor-elena",
-    "name": "Comedor Elena",
-    "category": "muebles",
-    "subcategory": "comedor",
-    "subcategoryLabel": "Juegos de Comedor",
-    "image": "comedor-elena.jpg",
-    "price": null,
-    "compareAtPrice": null,
-    "brand": "AudioPionner",
-    "description": "Juego de comedor 4 puestos. Elegante, ideal para espacios pequeños. Estructura resistente y acabados finos.",
-    "specs": {
-      "Puestos": "4",
-      "Material": "Madera / MDF + tapizado",
-      "Garantía": "12 meses"
-    },
-    "pickup": true,
-    "stock": 5,
-    "cutout": "cutouts/comedor-elena.webp"
-  },
-  {
-    "id": 51,
-    "slug": "comedor-arag-n-6-puestos",
-    "name": "Comedor Aragón 6 Puestos",
-    "category": "muebles",
-    "subcategory": "comedor",
-    "subcategoryLabel": "Juegos de Comedor",
-    "image": "comedor-aragon-6p.jpg",
-    "price": null,
-    "compareAtPrice": null,
-    "brand": "AudioPionner",
-    "description": "Juego de comedor 6 puestos. Elegante, ideal para espacios grandes. Estructura resistente y acabados finos.",
-    "specs": {
-      "Puestos": "6",
-      "Material": "Madera / MDF + tapizado",
-      "Garantía": "12 meses"
-    },
-    "pickup": true,
-    "stock": 5,
-    "cutout": "cutouts/comedor-aragon-6p.webp"
-  },
-  {
-    "id": 52,
-    "slug": "comedor-danna-6-puestos",
-    "name": "Comedor Danna 6 Puestos",
-    "category": "muebles",
-    "subcategory": "comedor",
-    "subcategoryLabel": "Juegos de Comedor",
-    "image": "comedor-danna-6p.jpg",
-    "price": null,
-    "compareAtPrice": null,
-    "brand": "AudioPionner",
-    "description": "Juego de comedor 6 puestos. Elegante, ideal para espacios grandes. Estructura resistente y acabados finos.",
-    "specs": {
-      "Puestos": "6",
-      "Material": "Madera / MDF + tapizado",
-      "Garantía": "12 meses"
-    },
-    "pickup": true,
-    "stock": 5,
-    "cutout": "cutouts/comedor-danna-6p.webp"
-  },
-  {
-    "id": 53,
-    "slug": "comedor-bruno-6-puestos",
-    "name": "Comedor Bruno 6 Puestos",
-    "category": "muebles",
-    "subcategory": "comedor",
-    "subcategoryLabel": "Juegos de Comedor",
-    "image": "comedor-bruno-6p.jpg",
-    "price": null,
-    "compareAtPrice": null,
-    "brand": "AudioPionner",
-    "description": "Juego de comedor 6 puestos. Elegante, ideal para espacios grandes. Estructura resistente y acabados finos.",
-    "specs": {
-      "Puestos": "6",
-      "Material": "Madera / MDF + tapizado",
-      "Garantía": "12 meses"
-    },
-    "pickup": true,
-    "stock": 5,
-    "cutout": "cutouts/comedor-bruno-6p.webp"
-  },
-  {
-    "id": 54,
-    "slug": "comedor-danna-4-puestos",
-    "name": "Comedor Danna 4 Puestos",
-    "category": "muebles",
-    "subcategory": "comedor",
-    "subcategoryLabel": "Juegos de Comedor",
-    "image": "comedor-danna-4p.jpg",
-    "price": null,
-    "compareAtPrice": null,
-    "brand": "AudioPionner",
-    "description": "Juego de comedor 4 puestos. Elegante, ideal para espacios pequeños. Estructura resistente y acabados finos.",
-    "specs": {
-      "Puestos": "4",
-      "Material": "Madera / MDF + tapizado",
-      "Garantía": "12 meses"
-    },
-    "pickup": true,
-    "stock": 5,
-    "cutout": "cutouts/comedor-danna-4p.webp"
-  },
-  {
-    "id": 55,
-    "slug": "comedor-reina-4-puestos",
-    "name": "Comedor Reina 4 Puestos",
-    "category": "muebles",
-    "subcategory": "comedor",
-    "subcategoryLabel": "Juegos de Comedor",
-    "image": "comedor-reina-4p.jpg",
-    "price": null,
-    "compareAtPrice": null,
-    "brand": "AudioPionner",
-    "description": "Juego de comedor 4 puestos. Elegante, ideal para espacios pequeños. Estructura resistente y acabados finos.",
-    "specs": {
-      "Puestos": "4",
-      "Material": "Madera / MDF + tapizado",
-      "Garantía": "12 meses"
-    },
-    "pickup": true,
-    "stock": 5,
-    "cutout": "cutouts/comedor-reina-4p.webp"
   },
   {
     "id": 56,
@@ -1148,27 +812,6 @@ const PRODUCTS = [
         "cutout": "cutouts/comedor-tainer.webp"
       }
     ]
-  },
-  {
-    "id": 57,
-    "slug": "comedor-bruno-4-puestos",
-    "name": "Comedor Bruno 4 Puestos",
-    "category": "muebles",
-    "subcategory": "comedor",
-    "subcategoryLabel": "Juegos de Comedor",
-    "image": "comedor-bruno-4p.jpg",
-    "price": null,
-    "compareAtPrice": null,
-    "brand": "AudioPionner",
-    "description": "Juego de comedor 4 puestos. Elegante, ideal para espacios pequeños. Estructura resistente y acabados finos.",
-    "specs": {
-      "Puestos": "4",
-      "Material": "Madera / MDF + tapizado",
-      "Garantía": "12 meses"
-    },
-    "pickup": true,
-    "stock": 5,
-    "cutout": "cutouts/comedor-bruno-4p.webp"
   },
   {
     "id": 58,
@@ -1213,27 +856,6 @@ const PRODUCTS = [
     "cutout": "cutouts/comedor-reina-isabella.webp"
   },
   {
-    "id": 60,
-    "slug": "comedor-camila-mesa-redonda",
-    "name": "Comedor Camila Mesa Redonda",
-    "category": "muebles",
-    "subcategory": "comedor",
-    "subcategoryLabel": "Juegos de Comedor",
-    "image": "comedor-camila.jpg",
-    "price": null,
-    "compareAtPrice": null,
-    "brand": "AudioPionner",
-    "description": "Juego de comedor 4 puestos. Elegante, ideal para espacios pequeños. Estructura resistente y acabados finos.",
-    "specs": {
-      "Puestos": "4",
-      "Material": "Madera / MDF + tapizado",
-      "Garantía": "12 meses"
-    },
-    "pickup": true,
-    "stock": 5,
-    "cutout": "cutouts/comedor-camila.webp"
-  },
-  {
     "id": 61,
     "slug": "comedor-evo-vidrio",
     "name": "Comedor Evo Vidrio",
@@ -1253,69 +875,6 @@ const PRODUCTS = [
     "pickup": true,
     "stock": 5,
     "cutout": "cutouts/comedor-evo-vidrio.webp"
-  },
-  {
-    "id": 62,
-    "slug": "comedor-redondo-cl-sico",
-    "name": "Comedor Redondo Clásico",
-    "category": "muebles",
-    "subcategory": "comedor",
-    "subcategoryLabel": "Juegos de Comedor",
-    "image": "comedor-redonda-clasico.jpg",
-    "price": null,
-    "compareAtPrice": null,
-    "brand": "AudioPionner",
-    "description": "Juego de comedor 4 puestos. Elegante, ideal para espacios pequeños. Estructura resistente y acabados finos.",
-    "specs": {
-      "Puestos": "4",
-      "Material": "Madera / MDF + tapizado",
-      "Garantía": "12 meses"
-    },
-    "pickup": true,
-    "stock": 5,
-    "cutout": "cutouts/comedor-redonda-clasico.webp"
-  },
-  {
-    "id": 63,
-    "slug": "comedor-nova-rectangular",
-    "name": "Comedor Nova Rectangular",
-    "category": "muebles",
-    "subcategory": "comedor",
-    "subcategoryLabel": "Juegos de Comedor",
-    "image": "comedor-rectangular-nova.jpg",
-    "price": null,
-    "compareAtPrice": null,
-    "brand": "AudioPionner",
-    "description": "Juego de comedor 4 puestos. Elegante, ideal para espacios pequeños. Estructura resistente y acabados finos.",
-    "specs": {
-      "Puestos": "4",
-      "Material": "Madera / MDF + tapizado",
-      "Garantía": "12 meses"
-    },
-    "pickup": true,
-    "stock": 5,
-    "cutout": "cutouts/comedor-rectangular-nova.webp"
-  },
-  {
-    "id": 64,
-    "slug": "comedor-nova-ovalada",
-    "name": "Comedor Nova Ovalada",
-    "category": "muebles",
-    "subcategory": "comedor",
-    "subcategoryLabel": "Juegos de Comedor",
-    "image": "comedor-ovalada-nova.jpg",
-    "price": null,
-    "compareAtPrice": null,
-    "brand": "AudioPionner",
-    "description": "Juego de comedor 4 puestos. Elegante, ideal para espacios pequeños. Estructura resistente y acabados finos.",
-    "specs": {
-      "Puestos": "4",
-      "Material": "Madera / MDF + tapizado",
-      "Garantía": "12 meses"
-    },
-    "pickup": true,
-    "stock": 5,
-    "cutout": "cutouts/comedor-ovalada-nova.webp"
   },
   {
     "id": 65,
@@ -1726,26 +1285,6 @@ const PRODUCTS = [
     "cutout": "cutouts/gavetero-nogal-4g2p.webp"
   },
   {
-    "id": 83,
-    "slug": "cama-perla",
-    "name": "Cama Perla",
-    "category": "muebles",
-    "subcategory": "camas",
-    "subcategoryLabel": "Camas",
-    "image": "cama-perla.jpg",
-    "price": null,
-    "compareAtPrice": null,
-    "brand": "AudioPionner",
-    "description": "Cama tapizada con cabecero amplio de paneles verticales. Elegancia para tu alcoba.",
-    "specs": {
-      "Medidas": "Consultar en tienda",
-      "Garantía": "12 meses"
-    },
-    "pickup": true,
-    "stock": null,
-    "cutout": "cutouts/cama-perla.webp"
-  },
-  {
     "id": 84,
     "slug": "bife-solari-con-espejo",
     "name": "Bifé Solari con Espejo",
@@ -1806,50 +1345,6 @@ const PRODUCTS = [
     "cutout": "cutouts/mesa-centro-roble-blanco.webp"
   },
   {
-    "id": 87,
-    "slug": "comedor-gabanna-6-puestos",
-    "name": "Comedor Gabanna 6 Puestos",
-    "category": "muebles",
-    "subcategory": "comedor",
-    "subcategoryLabel": "Juegos de Comedor",
-    "image": "comedor-gabanna-6p.jpg",
-    "price": null,
-    "compareAtPrice": null,
-    "brand": "AudioPionner",
-    "description": "Juego de comedor de 6 puestos, elegante y pensado para espacios amplios. Mesa cuadrada.",
-    "specs": {
-      "Puestos": "6",
-      "Mesa": "cuadrada",
-      "Medidas": "Consultar en tienda",
-      "Garantía": "12 meses"
-    },
-    "pickup": true,
-    "stock": null,
-    "cutout": "cutouts/comedor-gabanna-6p.webp"
-  },
-  {
-    "id": 88,
-    "slug": "comedor-tiffany",
-    "name": "Comedor Tiffany",
-    "category": "muebles",
-    "subcategory": "comedor",
-    "subcategoryLabel": "Juegos de Comedor",
-    "image": "comedor-tiffany.jpg",
-    "price": null,
-    "compareAtPrice": null,
-    "brand": "AudioPionner",
-    "description": "Juego de comedor de 4 puestos, elegante y pensado para espacios pequeños. Mesa cuadrada.",
-    "specs": {
-      "Puestos": "4",
-      "Mesa": "cuadrada",
-      "Medidas": "Consultar en tienda",
-      "Garantía": "12 meses"
-    },
-    "pickup": true,
-    "stock": null,
-    "cutout": "cutouts/comedor-tiffany.webp"
-  },
-  {
     "id": 90,
     "slug": "comedor-brawn",
     "name": "Comedor Brawn",
@@ -1870,54 +1365,6 @@ const PRODUCTS = [
     "pickup": true,
     "stock": null,
     "cutout": "cutouts/comedor-brawn.webp"
-  },
-  {
-    "id": 91,
-    "slug": "comedor-eco-natural",
-    "name": "Comedor Eco Natural",
-    "category": "muebles",
-    "subcategory": "comedor",
-    "subcategoryLabel": "Juegos de Comedor",
-    "image": "comedor-eco-natural.jpg",
-    "price": null,
-    "compareAtPrice": null,
-    "brand": "AudioPionner",
-    "description": "Juego de comedor de 4 puestos, elegante y pensado para espacios pequeños. Mesa cuadrada.",
-    "specs": {
-      "Puestos": "4",
-      "Mesa": "cuadrada",
-      "Medidas": "Consultar en tienda",
-      "Garantía": "12 meses"
-    },
-    "pickup": true,
-    "stock": null,
-    "cutout": "cutouts/comedor-eco-natural.webp"
-  },
-  {
-    "id": 92,
-    "slug": "comedor-nube",
-    "name": "Comedor Nube",
-    "category": "muebles",
-    "subcategory": "comedor",
-    "subcategoryLabel": "Juegos de Comedor",
-    "image": "comedor-nube.jpg",
-    "price": null,
-    "compareAtPrice": null,
-    "brand": "AudioPionner",
-    "description": "Comedor de mesa blanca con base de listones de madera y sillas tapizadas de líneas suaves. Elegante y cálido para tu espacio.",
-    "specs": {
-      "Puestos": "4",
-      "Mesa": "ovalada",
-      "Medidas": "Consultar en tienda",
-      "Garantía": "12 meses"
-    },
-    "pickup": true,
-    "stock": null,
-    "cutout": "cutouts/comedor-nube.webp",
-    "gallery": [
-      "comedor-nube.jpg",
-      "comedor-natural.jpg"
-    ]
   },
   {
     "id": 93,
@@ -2292,27 +1739,6 @@ const PRODUCTS = [
     "cutout": "cutouts/base-cama-blanco.webp"
   },
   {
-    "id": 105,
-    "slug": "camarote-rot",
-    "name": "Camarote Rot",
-    "category": "muebles",
-    "subcategory": "camas",
-    "subcategoryLabel": "Camas",
-    "image": "camarote-rot.jpg",
-    "price": null,
-    "compareAtPrice": null,
-    "brand": "AudioPionner",
-    "description": "Camarote en madera maciza con cabeceros tapizados, baranda de seguridad y escalera. Ideal para habitaciones de niños y jóvenes.",
-    "specs": {
-      "Medidas": "Consultar en tienda",
-      "Garantía": "12 meses",
-      "Tipo": "Camarote (cama doble altura)"
-    },
-    "pickup": true,
-    "stock": null,
-    "cutout": "cutouts/camarote-rot.webp"
-  },
-  {
     "id": 106,
     "slug": "cama-alondra",
     "name": "Cama Alondra",
@@ -2376,28 +1802,6 @@ const PRODUCTS = [
     "pickup": true,
     "stock": null,
     "cutout": "cutouts/comedor-toronto.webp"
-  },
-  {
-    "id": 109,
-    "slug": "comedor-gabanna-4-puestos",
-    "name": "Comedor Gabanna 4 Puestos",
-    "category": "muebles",
-    "subcategory": "comedor",
-    "subcategoryLabel": "Juegos de Comedor",
-    "image": "comedor-4-puestos-nueva.jpg",
-    "price": null,
-    "compareAtPrice": null,
-    "brand": "AudioPionner",
-    "description": "Nueva colección. Mesa cuadrada blanca con base dorada y 4 sillas tapizadas envolventes.",
-    "specs": {
-      "Medidas": "Consultar en tienda",
-      "Garantía": "12 meses",
-      "Puestos": "4"
-    },
-    "pickup": true,
-    "stock": null,
-    "nueva": true,
-    "cutout": "cutouts/comedor-4-puestos-nueva.webp"
   },
   {
     "id": 110,
@@ -2488,29 +1892,6 @@ const PRODUCTS = [
       "Patas": "Delgadas, tono champaña",
       "Sillas": "Tapizadas beige con espaldar curvo",
       "Medidas": "Consultar en tienda",
-      "Garantía": "12 meses"
-    },
-    "pickup": true,
-    "stock": null,
-    "nueva": true
-  },
-  {
-    "id": 112,
-    "slug": "cama-isabella-1-60",
-    "name": "Cama Isabella 1,60 m",
-    "category": "muebles",
-    "subcategory": "camas",
-    "subcategoryLabel": "Camas",
-    "image": "cama-isabella-160.jpg",
-    "cutout": "cutouts/cama-isabella-160.webp",
-    "price": null,
-    "compareAtPrice": null,
-    "brand": "AudioPionner",
-    "description": "Nueva colección. Cama tapizada de 1,60 m con cabecero de paneles verticales y marco en tono champaña, y base tapizada. Elegante y cómoda para tu alcoba.",
-    "specs": {
-      "Medida": "1,60 m",
-      "Cabecero": "Tapizado de paneles verticales con marco",
-      "Base": "Tapizada",
       "Garantía": "12 meses"
     },
     "pickup": true,
