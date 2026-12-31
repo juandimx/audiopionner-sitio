@@ -485,27 +485,6 @@ const PRODUCTS = [
     "cutout": "cutouts/cama-habana.webp"
   },
   {
-    "id": 26,
-    "slug": "cama-nocheros-cl-sica",
-    "name": "Cama + Nocheros (Clásica)",
-    "category": "muebles",
-    "subcategory": "camas",
-    "subcategoryLabel": "Camas",
-    "image": "cama-nocheros-1.jpg",
-    "price": null,
-    "compareAtPrice": null,
-    "brand": "AudioPionner",
-    "description": "Disponible en todas las medidas: 1m, 1.20m, 1.40m, 1.60m y 2x2m. Estructura reforzada y tapizado elegante.",
-    "specs": {
-      "Medidas disponibles": "1m · 1.20m · 1.40m · 1.60m · 2x2m",
-      "Material": "Madera + tapizado",
-      "Garantía": "12 meses"
-    },
-    "pickup": true,
-    "stock": 8,
-    "cutout": "cutouts/cama-nocheros-1.webp"
-  },
-  {
     "id": 27,
     "slug": "cama-litania",
     "name": "Cama Litania",
@@ -527,27 +506,6 @@ const PRODUCTS = [
     "cutout": "cutouts/cama-litania.webp"
   },
   {
-    "id": 28,
-    "slug": "cama-nocheros-moderna",
-    "name": "Cama + Nocheros (Moderna)",
-    "category": "muebles",
-    "subcategory": "camas",
-    "subcategoryLabel": "Camas",
-    "image": "cama-nocheros-2.jpg",
-    "price": null,
-    "compareAtPrice": null,
-    "brand": "AudioPionner",
-    "description": "Disponible en todas las medidas: 1m, 1.20m, 1.40m, 1.60m y 2x2m. Estructura reforzada y tapizado elegante.",
-    "specs": {
-      "Medidas disponibles": "1m · 1.20m · 1.40m · 1.60m · 2x2m",
-      "Material": "Madera + tapizado",
-      "Garantía": "12 meses"
-    },
-    "pickup": true,
-    "stock": 8,
-    "cutout": "cutouts/cama-nocheros-2.webp"
-  },
-  {
     "id": 29,
     "slug": "cama-imperial",
     "name": "Cama Imperial",
@@ -567,27 +525,6 @@ const PRODUCTS = [
     "pickup": true,
     "stock": 8,
     "cutout": "cutouts/cama-imperial.webp"
-  },
-  {
-    "id": 32,
-    "slug": "cama-nocheros-dorada",
-    "name": "Cama + Nocheros (Dorada)",
-    "category": "muebles",
-    "subcategory": "camas",
-    "subcategoryLabel": "Camas",
-    "image": "cama-nocheros-3.jpg",
-    "price": null,
-    "compareAtPrice": null,
-    "brand": "AudioPionner",
-    "description": "Disponible en todas las medidas: 1m, 1.20m, 1.40m, 1.60m y 2x2m. Estructura reforzada y tapizado elegante.",
-    "specs": {
-      "Medidas disponibles": "1m · 1.20m · 1.40m · 1.60m · 2x2m",
-      "Material": "Madera + tapizado",
-      "Garantía": "12 meses"
-    },
-    "pickup": true,
-    "stock": 8,
-    "cutout": "cutouts/cama-nocheros-3.webp"
   },
   {
     "id": 33,
